@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f766e">
+    <title>Alfred Brima Version — All 66 Books (Genesis to Revelation)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 text-stone-900 min-h-screen antialiased">
+    <div class="max-w-3xl mx-auto px-4 py-8 space-y-6">
+        <header class="bg-white border border-stone-200 rounded-2xl p-6 space-y-4 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-xs font-bold uppercase tracking-widest text-teal-700">
+                    Alfred Brima Version • Genesis to Revelation (66 Books)
+                </span>
+                <span id="testamentBadge" class="text-xs font-semibold px-2.5 py-1 rounded-full bg-teal-50 text-teal-800">
+                    New Testament
+                </span>
+            </div>
+
+            <div class="space-y-1">
+                <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-stone-900">
+                    Alfred Brima Version — Holy Bible
+                </h1>
+                <p class="text-sm text-stone-600">
+                    Simple, everyday English study &amp; paraphrase edition across all Old and New Testament books.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 border-t border-stone-100">
+                <div>
+                    <label for="versionSelect" class="block text-xs font-semibold text-stone-600 mb-1">
+                        Reference Text
+                    </label>
+                    <select
+                        id="versionSelect"
+                        onchange="loadChapter()"
+                        class="w-full bg-stone-50 border border-stone-300 rounded-xl px-3 py-2 text-xs font-semibold text-stone-800"
+                    >
+                        <option value="en-kjv" selected>Public Domain KJV Reference</option>
+                        <option value="en-asv">Public Domain ASV Reference</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="bookSelect" class="block text-xs font-semibold text-stone-600 mb-1">
+                        Book (Old &amp; New Testament)
+                    </label>
+                    <select
+                        id="bookSelect"
+                        onchange="onBookChange()"
+                        class="w-full bg-stone-50 border border-stone-300 rounded-xl px-3 py-2 text-xs font-semibold text-stone-800"
+                    ></select>
+                </div>
+
+                <div>
+                    <label for="chapterSelect" class="block text-xs font-semibold text-stone-600 mb-1">
+                        Chapter
+                    </label>
+                    <select
+                        id="chapterSelect"
+                        onchange="loadChapter()"
+                        class="w-full bg-stone-50 border border-stone-300 rounded-xl px-3 py-2 text-xs font-semibold text-stone-800"
+                    ></select>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+                <button
+                    type="button"
+                    onclick="prevChapter()"
+                    class="text-xs font-semibold px-3.5 py-2 rounded-xl bg-stone-100 text-stone-800 hover:bg-stone-200 transition"
+                >
+                    ← Previous Chapter
+                </button>
+                <button
+                    type="button"
+                    onclick="nextChapter()"
+                    class="text-xs font-semibold px-3.5 py-2 rounded-xl bg-teal-700 text-white hover:bg-teal-800 transition"
+                >
+                    Next Chapter →
+                </button>
+            </div>
+        </header>
+
+        <!-- Alfred Brima Version Simple-English Paraphrase & Notes -->
+        <section class="bg-teal-50/70 border border-teal-200 rounded-2xl p-6 space-y-3 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 class="text-base font-bold text-teal-950">
+                    Alfred Brima Version — Simple English Reading &amp; Notes
+                </h2>
+                <span class="text-[11px] font-semibold text-teal-800">Saved Automatically</span>
+            </div>
+            <p class="text-xs text-stone-700">
+                Plain, easy-to-read English summary, paraphrase, or personal note for this chapter.
+            </p>
+            <textarea
+                id="personalNoteInput"
+                rows="5"
+                oninput="savePersonalNote()"
+                placeholder="Write simple, clear English text or takeaways for this chapter..."
+                class="w-full bg-white border border-teal-200 rounded-xl p-3 text-sm text-stone-900 leading-relaxed focus:outline-none focus:border-teal-700"
+            ></textarea>
+        </section>
+
+        <!-- Reference Scripture Chapter -->
+        <main id="chapterContainer" class="bg-white border border-stone-200 rounded-2xl p-6 space-y-4 shadow-sm">
+            <p class="text-center text-stone-500 text-sm py-8">Loading chapter...</p>
+        </main>
+
+        <footer class="text-center text-xs text-stone-400 pt-2">
+            Alfred Brima Version • Complete 66-Book Bible (Genesis to Revelation)
+        </footer>
+    </div>
+
+    <script>
+        const BIBLE_BOOKS = [
+            // Old Testament (39)
+            { id: "genesis", name: "Genesis", chapters: 50, testament: "Old Testament" },
+            { id: "exodus", name: "Exodus", chapters: 40, testament: "Old Testament" },
+            { id: "leviticus", name: "Leviticus", chapters: 27, testament: "Old Testament" },
+            { id: "numbers", name: "Numbers", chapters: 36, testament: "Old Testament" },
+            { id: "deuteronomy", name: "Deuteronomy", chapters: 34, testament: "Old Testament" },
+            { id: "joshua", name: "Joshua", chapters: 24, testament: "Old Testament" },
+            { id: "judges", name: "Judges", chapters: 21, testament: "Old Testament" },
+            { id: "ruth", name: "Ruth", chapters: 4, testament: "Old Testament" },
+            { id: "1samuel", name: "1 Samuel", chapters: 31, testament: "Old Testament" },
+            { id: "2samuel", name: "2 Samuel", chapters: 24, testament: "Old Testament" },
+            { id: "1kings", name: "1 Kings", chapters: 22, testament: "Old Testament" },
+            { id: "2kings", name: "2 Kings", chapters: 25, testament: "Old Testament" },
+            { id: "1chronicles", name: "1 Chronicles", chapters: 29, testament: "Old Testament" },
+            { id: "2chronicles", name: "2 Chronicles", chapters: 36, testament: "Old Testament" },
+            { id: "ezra", name: "Ezra", chapters: 10, testament: "Old Testament" },
+            { id: "nehemiah", name: "Nehemiah", chapters: 13, testament: "Old Testament" },
+            { id: "esther", name: "Esther", chapters: 10, testament: "Old Testament" },
+            { id: "job", name: "Job", chapters: 42, testament: "Old Testament" },
+            { id: "psalms", name: "Psalms", chapters: 150, testament: "Old Testament" },
+            { id: "proverbs", name: "Proverbs", chapters: 31, testament: "Old Testament" },
+            { id: "ecclesiastes", name: "Ecclesiastes", chapters: 12, testament: "Old Testament" },
+            { id: "songofsolomon", name: "Song of Solomon", chapters: 8, testament: "Old Testament" },
+            { id: "isaiah", name: "Isaiah", chapters: 66, testament: "Old Testament" },
+            { id: "jeremiah", name: "Jeremiah", chapters: 52, testament: "Old Testament" },
+            { id: "lamentations", name: "Lamentations", chapters: 5, testament: "Old Testament" },
+            { id: "ezekiel", name: "Ezekiel", chapters: 48, testament: "Old Testament" },
+            { id: "daniel", name: "Daniel", chapters: 12, testament: "Old Testament" },
+            { id: "hosea", name: "Hosea", chapters: 14, testament: "Old Testament" },
+            { id: "joel", name: "Joel", chapters: 3, testament: "Old Testament" },
+            { id: "amos", name: "Amos", chapters: 9, testament: "Old Testament" },
+            { id: "obadiah", name: "Obadiah", chapters: 1, testament: "Old Testament" },
+            { id: "jonah", name: "Jonah", chapters: 4, testament: "Old Testament" },
+            { id: "micah", name: "Micah", chapters: 7, testament: "Old Testament" },
+            { id: "nahum", name: "Nahum", chapters: 3, testament: "Old Testament" },
+            { id: "habakkuk", name: "Habakkuk", chapters: 3, testament: "Old Testament" },
+            { id: "zephaniah", name: "Zephaniah", chapters: 3, testament: "Old Testament" },
+            { id: "haggai", name: "Haggai", chapters: 2, testament: "Old Testament" },
+            { id: "zechariah", name: "Zechariah", chapters: 14, testament: "Old Testament" },
+            { id: "malachi", name: "Malachi", chapters: 4, testament: "Old Testament" },
+
+            // New Testament (27)
+            { id: "matthew", name: "Matthew", chapters: 28, testament: "New Testament" },
+            { id: "mark", name: "Mark", chapters: 16, testament: "New Testament" },
+            { id: "luke", name: "Luke", chapters: 24, testament: "New Testament" },
+            { id: "john", name: "John", chapters: 21, testament: "New Testament" },
+            { id: "acts", name: "Acts", chapters: 28, testament: "New Testament" },
+            { id: "romans", name: "Romans", chapters: 16, testament: "New Testament" },
+            { id: "1corinthians", name: "1 Corinthians", chapters: 16, testament: "New Testament" },
+            { id: "2corinthians", name: "2 Corinthians", chapters: 13, testament: "New Testament" },
+            { id: "galatians", name: "Galatians", chapters: 6, testament: "New Testament" },
+            { id: "ephesians", name: "Ephesians", chapters: 6, testament: "New Testament" },
+            { id: "philippians", name: "Philippians", chapters: 4, testament: "New Testament" },
+            { id: "colossians", name: "Colossians", chapters: 4, testament: "New Testament" },
+            { id: "1thessalonians", name: "1 Thessalonians", chapters: 5, testament: "New Testament" },
+            { id: "2thessalonians", name: "2 Thessalonians", chapters: 3, testament: "New Testament" },
+            { id: "1timothy", name: "1 Timothy", chapters: 6, testament: "New Testament" },
+            { id: "2timothy", name: "2 Timothy", chapters: 4, testament: "New Testament" },
+            { id: "titus", name: "Titus", chapters: 3, testament: "New Testament" },
+            { id: "philemon", name: "Philemon", chapters: 1, testament: "New Testament" },
+            { id: "hebrews", name: "Hebrews", chapters: 13, testament: "New Testament" },
+            { id: "james", name: "James", chapters: 5, testament: "New Testament" },
+            { id: "1peter", name: "1 Peter", chapters: 5, testament: "New Testament" },
+            { id: "2peter", name: "2 Peter", chapters: 3, testament: "New Testament" },
+            { id: "1john", name: "1 John", chapters: 5, testament: "New Testament" },
+            { id: "2john", name: "2 John", chapters: 1, testament: "New Testament" },
+            { id: "3john", name: "3 John", chapters: 1, testament: "New Testament" },
+            { id: "jude", name: "Jude", chapters: 1, testament: "New Testament" },
+            { id: "revelation", name: "Revelation", chapters: 22, testament: "New Testament" }
+        ];
+
+        const STARTER_SIMPLE_ENGLISH = {
+            "genesis_1": "God created the heavens and the earth. Light, sky, land, seas, plants, sun, moon, stars, sea creatures, birds, land animals, and human beings came into being by God's word. God saw that everything He made was good and gave humans care over the earth.",
+            "psalms_23": "God takes care of His people like a good shepherd. Even in hard or scary times, He guides them, gives them rest and strength, and stays with them every day of their lives.",
+            "john_3": "Jesus explains that a person must be born again spiritually to enter God's kingdom. God loved the world so much that He sent His one and only Son so anyone who believes in Him can have eternal life instead of being lost."
+        };
+
+        const NOTE_PREFIX = "abv_simple_note_v1_";
+
+        function initSelectors() {
+            const bookSelect = document.getElementById("bookSelect");
+            bookSelect.innerHTML = BIBLE_BOOKS.map((b) => {
+                const tag = b.testament === "Old Testament" ? "OT" : "NT";
+                return `<option value="${b.id}" ${b.id === "genesis" ? "selected" : ""}>${b.name} (${tag})</option>`;
+            }).join("");
+            populateChapters(1);
+        }
+
+        function populateChapters(defaultChapter = 1) {
+            const bookId = document.getElementById("bookSelect").value;
+            const book = BIBLE_BOOKS.find((b) => b.id === bookId) || BIBLE_BOOKS[0];
+            const badge = document.getElementById("testamentBadge");
+            if (badge) badge.textContent = book.testament;
+
+            const chapterSelect = document.getElementById("chapterSelect");
+            const safeChapter = Math.min(defaultChapter, book.chapters);
+
+            chapterSelect.innerHTML = Array.from({ length: book.chapters }, (_, i) => {
+                const ch = i + 1;
+                return `<option value="${ch}" ${ch === safeChapter ? "selected" : ""}>Chapter ${ch}</option>`;
+            }).join("");
+        }
+
+        function onBookChange() {
+            populateChapters(1);
+            loadChapter();
+        }
+
+        function getChapterKey() {
+            const book = document.getElementById("bookSelect").value;
+            const ch = document.getElementById("chapterSelect").value;
+            return `${book}_${ch}`;
+        }
+
+        function loadPersonalNote() {
+            const input = document.getElementById("personalNoteInput");
+            if (!input) return;
+            const key = getChapterKey();
+            const saved = localStorage.getItem(`${NOTE_PREFIX}${key}`);
+            input.value = saved !== null ? saved : (STARTER_SIMPLE_ENGLISH[key] || "");
+        }
+
+        function savePersonalNote() {
+            const input = document.getElementById("personalNoteInput");
+            if (!input) return;
+            const key = getChapterKey();
+            localStorage.setItem(`${NOTE_PREFIX}${key}`, input.value);
+        }
+
+        async function loadChapter() {
+            const version = document.getElementById("versionSelect").value;
+            const bookId = document.getElementById("bookSelect").value;
+            const chapter = document.getElementById("chapterSelect").value;
+            const bookObj = BIBLE_BOOKS.find((b) => b.id === bookId) || BIBLE_BOOKS[0];
+            const container = document.getElementById("chapterContainer");
+
+            loadPersonalNote();
+            container.innerHTML = `<p class="text-center text-stone-500 text-sm py-8">Loading ${bookObj.name} ${chapter}...</p>`;
+
+            const url = `https://cdn.jsdelivr.net/gh/wldeh/bible-api/bibles/${version}/books/${bookId}/chapters/${chapter}.json`;
+
+            try {
+                const res = await fetch(url);
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                const data = await res.json();
+                const verses = Array.isArray(data) ? data : (data.verses || []);
+
+                if (!verses.length) {
+                    container.innerHTML = `<p class="text-sm text-stone-500">No verses found for this chapter.</p>`;
+                    return;
+                }
+
+                container.innerHTML = `
+                    <div class="border-b border-stone-100 pb-3">
+                        <p class="text-xs font-bold uppercase tracking-wider text-teal-700">
+                            ${bookObj.testament} • Reference Passage
+                        </p>
+                        <h2 class="text-xl font-bold text-stone-900">${bookObj.name} ${chapter}</h2>
+                    </div>
+                    <div class="space-y-2.5 text-sm sm:text-base text-stone-800 leading-relaxed">
+                        ${verses.map((v, idx) => {
+                            const num = v.verse ?? (idx + 1);
+                            const text = String(v.text ?? "").trim();
+                            return `<p><sup class="text-xs font-bold text-teal-700 mr-1.5">${num}</sup>${text}</p>`;
+                        }).join("")}
+                    </div>
+                `;
+            } catch (err) {
+                container.innerHTML = `
+                    <p class="text-sm text-rose-700">
+                        Could not load reference verses right now (${err.message}). Your Alfred Brima Version notes above remain available.
+                    </p>
+                `;
+            }
+        }
+
+        function prevChapter() {
+            const chSelect = document.getElementById("chapterSelect");
+            const current = parseInt(chSelect.value, 10);
+            if (current > 1) {
+                chSelect.value = String(current - 1);
+                loadChapter();
+            }
+        }
+
+        function nextChapter() {
+            const chSelect = document.getElementById("chapterSelect");
+            const current = parseInt(chSelect.value, 10);
+            if (current < chSelect.options.length) {
+                chSelect.value = String(current + 1);
+                loadChapter();
+            }
+        }
+
+        initSelectors();
+        loadChapter();
+    </script>
+</body>
+</html>
