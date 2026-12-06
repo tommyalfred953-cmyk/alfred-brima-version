@@ -2,61 +2,142 @@
   "book": "Genesis",
   "number": 1,
   "testament": "Old Testament",
-  "chapterRange": "1-10",
+  "chapter": 1,
+  "summary": "At the start of time, God brings the cosmos and earth into order across six days, filling sky, sea, and land with life and forming humanity in God's own likeness.",
+  "verses": {
+    "1": "At the start of everything, God made the sky above and the earth below.",
+    "2": "At first the earth had no shape and held nothing, while deep darkness covered the ocean depths and God's Spirit moved gently over the waters.",
+    "3": "God called for light to appear, and light broke through.",
+    "4": "God saw how good the light was and drew a clear line between light and darkness.",
+    "5": "God named the light 'day' and the darkness 'night'; evening came and morning followed, marking day one.",
+    "6": "Next, God spoke a wide expanse into place to divide the waters below from the waters above.",
+    "7": "God formed this expanse and separated the waters beneath it from those above it, just as spoken.",
+    "8": "God called that expanse 'sky'; evening passed and morning came, marking day two.",
+    "9": "Then God commanded the waters under the sky to gather into one place so dry land could rise up, and it happened.",
+    "10": "God named the dry ground 'land' and the gathered waters 'seas,' and saw that it was good.",
+    "11": "God told the earth to sprout green life—plants that carry seed and fruit trees bearing seed inside their fruit, each after its own kind—and it came to be.",
+    "12": "The ground brought forth seed-bearing plants and fruit trees with seeds inside, each true to its own kind, and God saw that it was good.",
+    "13": "Evening came and morning followed, marking day three.",
+    "14": "Then God called for lights across the sky to mark seasons, special days, and years, and to divide day from night.",
+    "15": "They were set in the open sky to shine light down upon the earth, and it was so.",
+    "16": "God made two great lights—a brighter one to rule the day and a lesser one to rule the night—along with the stars.",
+    "17": "God placed them across the sky to shed light on the earth,",
+    "18": "to govern day and night and separate light from darkness, and saw that it was good.",
+    "19": "Evening came and morning followed, marking day four.",
+    "20": "God then told the waters to teem with living creatures and told birds to soar across the sky above the earth.",
+    "21": "God created the great sea creatures, every living thing that moves through the waters according to its kind, and every winged bird according to its kind, and saw that it was good.",
+    "22": "God blessed them and told the sea life to multiply and fill the waters, and told the birds to increase across the earth.",
+    "23": "Evening came and morning followed, marking day five.",
+    "24": "God then called for the earth to bring forth living creatures by their kinds—cattle, creeping things, and wild beasts of the earth each in its own kind—and it happened.",
+    "25": "God made the wild animals by their kinds, the cattle by their kinds, and every creature that crawls along the ground by its kind, and saw that it was good.",
+    "26": "Then God said, 'Let us make human beings in our image, resembling us, so they can care for and rule over the fish of the sea, the birds of the air, the cattle, all the earth, and every creeping thing on the ground.'",
+    "27": "So God created humanity in God's own image, reflecting God's image—male and female God created them.",
+    "28": "God blessed them and said, 'Multiply, fill the earth, and bring it under your care; take charge of the fish in the sea, the birds in the sky, and every living thing that moves on the earth.'",
+    "29": "God also said, 'Look, I have given you every seed-bearing plant across the whole earth and every tree with seed-bearing fruit to be your food.",
+    "30": "And to every wild beast, every bird of the sky, and every creature moving on the ground that has the breath of life, I give every green plant for food,' and it was so.",
+    "31": "God looked over everything made, and it was very good; evening came and morning followed, marking day six."
+  }
+}
+{
+  "book": "Genesis",
+  "number": 1,
+  "testament": "Old Testament",
+  "chapter": 2,
+  "summary": "God finishes the work of creation, sets apart the seventh day as sacred rest, forms humanity from the earth's soil in Eden, and establishes marriage between man and woman.",
+  "verses": {
+    "1": "So the sky, the earth, and everything filling them stood complete.",
+    "2": "By the seventh day, God had finished the work done so far, and on the seventh day God rested from all the work undertaken.",
+    "3": "God blessed the seventh day and set it apart as holy, because on that day God rested from all the creating work carried out.",
+    "4": "This is the story of how the sky and the earth came to be when they were made, when the LORD God formed earth and sky.",
+    "5": "Before any field bush had sprouted on the earth and before any wild plant had sprung up, the LORD God had not sent rain onto the land, nor was there anyone yet to work the ground.",
+    "6": "Instead, mist rose from the earth and watered the whole surface of the ground.",
+    "7": "Then the LORD God shaped a human being from the dust of the ground, breathed the breath of life into the nostrils, and the person became a living soul.",
+    "8": "Next, the LORD God planted a garden eastward in Eden and placed there the human who had been shaped.",
+    "9": "The LORD God made every kind of tree grow out of the ground—pleasing to look at and good for food—including the tree of life at the center of the garden and the tree of knowing good and evil.",
+    "10": "A river flowed out of Eden to water the garden, and from there it split into four headwaters.",
+    "11": "The first was named Pishon; it wound through the whole land of Havilah, where gold is found.",
+    "12": "The gold of that land was fine, and aromatic resin and onyx stone were there as well.",
+    "13": "The second river was named Gihon, winding through the whole land of Cush.",
+    "14": "The third river was named Tigris, flowing east of Assyria, and the fourth river was the Euphrates.",
+    "15": "The LORD God placed the human in the garden of Eden to tend it and watch over it.",
+    "16": "And the LORD God gave this instruction: 'You may eat freely from any tree in the garden,",
+    "17": "except you must not eat from the tree of knowing good and evil, for on the day you eat from it you will surely die.'",
+    "18": "Then the LORD God said, 'It is not good for the human to be alone; I will make a helper suited to him.'",
+    "19": "So the LORD God shaped from the ground every wild beast of the field and every bird of the sky and brought them to the human to see what he would call them; whatever he called each living creature became its name.",
+    "20": "The human gave names to all the livestock, the birds of the sky, and every wild animal, yet no helper suited to him was found.",
+    "21": "Then the LORD God brought a deep sleep over the human, and while he slept took one of his ribs and closed up the flesh in its place.",
+    "22": "From the rib taken from the human, the LORD God built a woman and brought her to him.",
+    "23": "The man exclaimed, 'This at last is bone from my bones and flesh from my flesh; she shall be called woman, because she was taken out of man.'",
+    "24": "That is why a man leaves his father and mother and clings to his wife, and the two become one flesh.",
+    "25": "Both the man and his wife were naked, and neither felt ashamed."
+  }
+}
+{
+  "book": "Genesis",
+  "number": 1,
+  "testament": "Old Testament",
   "chapters": [
     {
-      "chapter": 1,
-      "summary": "God creates the heavens, the earth, light, sky, land, plants, lights in the sky, sea and sky creatures, land animals, and human beings in God's image.",
+      "chapter": 3,
+      "summary": "A crafty serpent persuades Eve and Adam to eat fruit from the forbidden tree; guilt and fear follow, God speaks judgment and a promise of future conflict, and they are sent out of Eden.",
       "verses": {
-        "1": "At the very beginning, God created the heavens and the earth.",
-        "2": "The earth was empty and dark, and the Spirit of God moved over the deep waters.",
-        "3": "God spoke and said, 'Let there be light,' and light came into being."
+        "1": "Now the serpent was more clever than any wild creature the LORD God had made, and it asked the woman, 'Did God really say you cannot eat from any tree in the garden?'",
+        "2": "The woman answered the serpent, 'We may eat fruit from the trees of the garden,",
+        "3": "but about the fruit of the tree at the center of the garden, God said you must not eat it or even touch it, or you will die.'",
+        "4": "The serpent replied to the woman, 'You certainly will not die.",
+        "5": "God knows that the moment you eat from it your eyes will open, and you will become like God, knowing both good and evil.'",
+        "6": "Seeing that the tree's fruit was good for food, pleasing to the sight, and desirable for gaining insight, the woman took some and ate it, and she also gave some to her husband with her, and he ate.",
+        "7": "Then both of their eyes were opened, and they realized they were naked; so they stitched fig leaves together and made coverings for themselves.",
+        "8": "Then they heard the sound of the LORD God walking through the garden in the cool of the day, and the man and his wife hid among the garden trees away from the LORD God.",
+        "9": "The LORD God called out to the man and asked, 'Where are you?'",
+        "10": "He answered, 'I heard you moving in the garden, and because I was naked I felt afraid and hid.'",
+        "11": "God asked, 'Who told you that you were naked? Have you eaten from the tree I told you not to eat from?'",
+        "12": "The man said, 'The woman you placed here with me gave me fruit from the tree, and I ate.'",
+        "13": "Then the LORD God asked the woman, 'What is this you have done?' and the woman said, 'The serpent tricked me, and I ate.'",
+        "14": "Then the LORD God said to the serpent, 'Because you did this, you are cursed above all livestock and every wild beast; you will slide on your belly and eat dust for all the days of your life.",
+        "15": "I will put lasting hostility between you and the woman, and between your offspring and hers; your offspring will strike at the heel, while hers will crush the head.'",
+        "16": "To the woman God said, 'I will greatly increase your pain in bearing children; with heavy labor you will give birth to children, yet your desire will be toward your husband, and he will rule over you.'",
+        "17": "To Adam God said, 'Because you listened to your wife and ate from the tree I commanded you not to eat from, the ground is cursed on your account; through hard toil you will eat from it all the days of your life.",
+        "18": "It will bring forth thorns and thistles for you, and you will eat the plants of the open field.",
+        "19": "By the sweat of your brow you will earn your bread until you return to the ground from which you were taken, for dust you are and to dust you will return.'",
+        "20": "Adam named his wife Eve, because she was to become the mother of everyone living.",
+        "21": "The LORD God made garments of animal skin for Adam and his wife and clothed them.",
+        "22": "Then the LORD God said, 'Look, the human has become like one of us in knowing good and evil; now he must not reach out his hand, take also from the tree of life, eat, and live forever.'",
+        "23": "So the LORD God sent him out from the garden of Eden to farm the soil from which he had been taken.",
+        "24": "After driving the man out, God stationed cherubim and a whirling, flaming sword on the east side of the garden of Eden to guard the way to the tree of life."
       }
     },
     {
-      "chapter": 2,
-      "summary": "God rests on the seventh day, plants the garden of Eden, forms Adam from dust, gives him work and boundaries, and creates Eve as his partner.",
-      "verses": {}
-    },
-    {
-      "chapter": 3,
-      "summary": "A serpent tempts Eve and Adam to eat from the forbidden tree; shame and brokenness enter the world, God announces consequences and future hope, and they are sent out of Eden.",
-      "verses": {}
-    },
-    {
       "chapter": 4,
-      "summary": "Cain and Abel bring offerings to God; out of jealousy Cain kills Abel, faces God's judgment with a protective mark, and the family line continues through Seth.",
-      "verses": {}
-    },
-    {
-      "chapter": 5,
-      "summary": "Traces the family line from Adam through Seth to Noah, highlighting long lifespans, Enoch's close walk with God, and the recurring reminder of human mortality.",
-      "verses": {}
-    },
-    {
-      "chapter": 6,
-      "summary": "Widespread violence and corruption fill the earth, grieving God, while Noah finds favor with God and is instructed to build a large ark to save his family and animals.",
-      "verses": {}
-    },
-    {
-      "chapter": 7,
-      "summary": "Noah, his household, and the animals enter the ark as heavy rain and deep waters cover the earth for forty days and nights.",
-      "verses": {}
-    },
-    {
-      "chapter": 8,
-      "summary": "The floodwaters gradually go down, the ark rests on the mountains of Ararat, birds are sent out to test the ground, and Noah worships God after leaving the ark.",
-      "verses": {}
-    },
-    {
-      "chapter": 9,
-      "summary": "God blesses Noah and his sons, sets clear rules for life, promises never again to flood the whole earth with the rainbow as a sign, and records later family events.",
-      "verses": {}
-    },
-    {
-      "chapter": 10,
-      "summary": "Lists the nations and family lines descended from Noah's sons—Japheth, Ham, and Shem—spreading across different lands and languages.",
-      "verses": {}
+      "summary": "Adam and Eve have sons Cain and Abel; Cain's jealousy leads him to kill Abel, God marks Cain for protection, and the family line continues through Seth.",
+      "verses": {
+        "1": "Adam knew his wife Eve intimately, and she conceived and gave birth to Cain, saying, 'With the LORD's help I have gained a man.'",
+        "2": "Later she gave birth to his brother Abel; Abel became a keeper of flocks, while Cain worked the soil.",
+        "3": "As time went on, Cain brought an offering of produce from the ground to the LORD,",
+        "4": "and Abel also brought an offering from the firstborn of his flock and their choice portions; the LORD looked with favor on Abel and his offering,",
+        "5": "but did not look with favor on Cain and his offering. Cain grew fiercely angry, and his face fell.",
+        "6": "The LORD asked Cain, 'Why are you angry, and why has your face fallen?",
+        "7": "If you do what is right, will you not be accepted? And if you do not do what is right, sin is crouching at the door; its desire is for you, yet you must master it.'",
+        "8": "Cain spoke to his brother Abel, and while they were out in the field, Cain rose up against his brother Abel and killed him.",
+        "9": "Then the LORD asked Cain, 'Where is your brother Abel?' and he answered, 'I do not know; am I my brother's keeper?'",
+        "10": "God said, 'What have you done? Your brother's blood cries out to me from the ground.",
+        "11": "Now you are cursed from the ground, which opened its mouth to take your brother's blood from your hand.",
+        "12": "When you work the ground, it will no longer yield its strength to you; you will become a restless wanderer across the earth.'",
+        "13": "Cain said to the LORD, 'My punishment is too heavy for me to bear.",
+        "14": "Today you are driving me away from the soil and from your presence, and I will be hidden and a restless wanderer on the earth, so anyone who finds me will kill me.'",
+        "15": "The LORD told him, 'Not so; anyone who kills Cain will suffer sevenfold vengeance,' and the LORD placed a mark on Cain so no one finding him would strike him down.",
+        "16": "Then Cain went out from the LORD's presence and settled in the land of Nod, east of Eden.",
+        "17": "Cain knew his wife intimately, and she conceived and gave birth to Enoch; Cain built a city and named it Enoch after his son.",
+        "18": "To Enoch was born Irad, Irad fathered Mehujael, Mehujael fathered Methushael, and Methushael fathered Lamech.",
+        "19": "Lamech took two wives: the name of the first was Adah, and the name of the second was Zillah.",
+        "20": "Adah gave birth to Jabal, who became the ancestor of those who live in tents and keep livestock.",
+        "21": "His brother's name was Jubal, who became the ancestor of all who play the harp and flute.",
+        "22": "Zillah also gave birth to Tubal-cain, who forged tools of bronze and iron, and Tubal-cain's sister was Naamah.",
+        "23": "Lamech said to his wives, 'Adah and Zillah, hear my voice; wives of Lamech, listen to what I say: I have killed a man for wounding me, a young man for striking me.",
+        "24": "If Cain is avenged seven times, then Lamech will be avenged seventy-seven times.'",
+        "25": "Adam knew his wife again, and she gave birth to a son and named him Seth, saying, 'God has appointed another child for me in place of Abel, since Cain killed him.'",
+        "26": "To Seth also a son was born, and he named him Enosh; at that time people began to call on the name of the LORD."
+      }
     }
   ]
 }
@@ -64,57 +145,102 @@
   "book": "Genesis",
   "number": 1,
   "testament": "Old Testament",
-  "chapterRange": "11-20",
   "chapters": [
     {
-      "chapter": 11,
-      "summary": "People unite to build a tower at Babel to make a name for themselves, God scatters them by mixing their languages, and the family line leads to Terah and Abram.",
-      "verses": {}
+      "chapter": 5,
+      "summary": "Traces the family line from Adam through Seth to Noah, noting each generation's long years, Enoch's walk with God and taking up, and Lamech's hope for Noah.",
+      "verses": {
+        "1": "This is the written record of Adam's family line: when God created humanity, God made people in God's own likeness.",
+        "2": "God created them male and female, blessed them, and gave them the name 'Mankind' on the day they were created.",
+        "3": "When Adam had lived one hundred and thirty years, he fathered a son in his own likeness and image and named him Seth.",
+        "4": "After fathering Seth, Adam lived eight hundred years and had other sons and daughters.",
+        "5": "Adam lived nine hundred and thirty years in total, and then he died.",
+        "6": "When Seth had lived one hundred and five years, he fathered Enosh.",
+        "7": "After fathering Enosh, Seth lived eight hundred and seven years and had other sons and daughters.",
+        "8": "Seth lived nine hundred and twelve years in total, and then he died.",
+        "9": "When Enosh had lived ninety years, he fathered Kenan.",
+        "10": "After fathering Kenan, Enosh lived eight hundred and fifteen years and had other sons and daughters.",
+        "11": "Enosh lived nine hundred and five years in total, and then he died.",
+        "12": "When Kenan had lived seventy years, he fathered Mahalalel.",
+        "13": "After fathering Mahalalel, Kenan lived eight hundred and forty years and had other sons and daughters.",
+        "14": "Kenan lived nine hundred and ten years in total, and then he died.",
+        "15": "When Mahalalel had lived sixty-five years, he fathered Jared.",
+        "16": "After fathering Jared, Mahalalel lived eight hundred and thirty years and had other sons and daughters.",
+        "17": "Mahalalel lived eight hundred and ninety-five years in total, and then he died.",
+        "18": "When Jared had lived one hundred and sixty-two years, he fathered Enoch.",
+        "19": "After fathering Enoch, Jared lived eight hundred years and had other sons and daughters.",
+        "20": "Jared lived nine hundred and sixty-two years in total, and then he died.",
+        "21": "When Enoch had lived sixty-five years, he fathered Methuselah.",
+        "22": "After fathering Methuselah, Enoch walked faithfully with God for three hundred years and had other sons and daughters.",
+        "23": "Enoch lived three hundred and sixty-five years in total.",
+        "24": "Enoch walked faithfully with God, and then he was no more, because God took him.",
+        "25": "When Methuselah had lived one hundred and eighty-seven years, he fathered Lamech.",
+        "26": "After fathering Lamech, Methuselah lived seven hundred and eighty-two years and had other sons and daughters.",
+        "27": "Methuselah lived nine hundred and sixty-nine years in total, and then he died.",
+        "28": "When Lamech had lived one hundred and eighty-two years, he fathered a son.",
+        "29": "He named him Noah and said, 'This one will bring us comfort from our hard labor and the painful toil of our hands on the ground that the LORD has cursed.'",
+        "30": "After fathering Noah, Lamech lived five hundred and ninety-five years and had other sons and daughters.",
+        "31": "Lamech lived seven hundred and seventy-seven years in total, and then he died.",
+        "32": "When Noah was five hundred years old, he fathered Shem, Ham, and Japheth."
+      }
     },
     {
-      "chapter": 12,
-      "summary": "God calls Abram to leave his homeland for a new land with promises of blessing, and Abram and Sarai travel to Canaan and later experience hardship in Egypt.",
-      "verses": {}
+      "chapter": 6,
+      "summary": "As people multiply and evil spreads across the earth, God sets a human lifespan limit and decides to send a flood, while Noah finds grace and builds the ark as instructed.",
+      "verses": {
+        "1": "When people began to increase in number across the earth and daughters were born to them,",
+        "2": "the sons of God saw that the daughters of humans were attractive, and they took whichever women they chose as wives.",
+        "3": "Then the LORD said, 'My Spirit will not contend with humans forever, since they are mortal flesh; their days will be one hundred and twenty years.'",
+        "4": "The Nephilim were on the earth in those days—and also afterward—when the sons of God went in to the daughters of humans and had children by them; they were the mighty heroes of old, men of renown.",
+        "5": "The LORD saw that human wickedness had grown great on the earth and that every plan of the human heart was bent only on evil all the time.",
+        "6": "The LORD regretted making humans on the earth, and deep sorrow filled God's heart.",
+        "7": "So the LORD said, 'I will wipe out from the face of the ground the humans I created—along with animals, creeping creatures, and birds of the sky—for I regret that I made them.'",
+        "8": "Yet Noah found grace in the eyes of the LORD.",
+        "9": "This is the account of Noah: Noah was a righteous man, blameless among the people of his generation, and Noah walked faithfully with God.",
+        "10": "Noah fathered three sons: Shem, Ham, and Japheth.",
+        "11": "Now the earth had become corrupt in God's sight, and violence filled the earth.",
+        "12": "God looked at the earth and saw how corrupt it was, because all flesh had corrupted its way on the earth.",
+        "13": "So God said to Noah, 'The end of all flesh has come before me, for the earth is filled with violence because of them; I am going to destroy them along with the earth.",
+        "14": "Make yourself an ark of gopher wood; build rooms inside the ark and coat it inside and out with pitch.",
+        "15": "This is how you must build it: the ark is to be three hundred cubits long, fifty cubits wide, and thirty cubits high.",
+        "16": "Make a roof opening for the ark, finish it a cubit from the top, put a door in the side of the ark, and build lower, second, and third decks.",
+        "17": "For my part, I am bringing floodwaters over the earth to destroy all flesh under heaven that has the breath of life; everything on the earth will perish.",
+        "18": "But I will establish my covenant with you, and you will enter the ark—you, your sons, your wife, and your sons' wives with you.",
+        "19": "And from every living creature of all flesh, you must bring two of every kind into the ark to keep them alive with you—male and female.",
+        "20": "Of the birds according to their kinds, of the livestock according to their kinds, and of every creature that crawls on the ground according to its kind, two of each will come to you to stay alive.",
+        "21": "Also gather for yourself every kind of food that is eaten and store it up, to serve as food for you and for them.'",
+        "22": "Noah did everything just as God commanded him; he did it all."
+      }
     },
     {
-      "chapter": 13,
-      "summary": "Abram and Lot return from Egypt with large herds; to keep peace between their workers, they separate, and God reaffirms the land promise to Abram.",
-      "verses": {}
-    },
-    {
-      "chapter": 14,
-      "summary": "Regional kings go to war and capture Lot; Abram leads a rescue mission to bring Lot back and is blessed by Melchizedek, king of Salem and priest of God.",
-      "verses": {}
-    },
-    {
-      "chapter": 15,
-      "summary": "God reassures a concerned Abram with promises of descendants as numerous as the stars and makes a solemn covenant regarding his offspring and the land.",
-      "verses": {}
-    },
-    {
-      "chapter": 16,
-      "summary": "Sarai gives her servant Hagar to Abram to have a child; tension rises, Hagar flees into the wilderness where God's messenger meets her, and Ishmael is born.",
-      "verses": {}
-    },
-    {
-      "chapter": 17,
-      "summary": "God renews the covenant with Abram, changes his name to Abraham and Sarai's to Sarah, establishes circumcision as a sign, and promises a son named Isaac.",
-      "verses": {}
-    },
-    {
-      "chapter": 18,
-      "summary": "Three visitors arrive at Abraham's camp, repeat the promise of a son for Sarah, and Abraham pleads with God for mercy on righteous people in Sodom.",
-      "verses": {}
-    },
-    {
-      "chapter": 19,
-      "summary": "Two messengers warn Lot to flee Sodom before fire and sulfur destroy Sodom and Gomorrah; Lot's family escapes, though his wife looks back and turns into a pillar of salt.",
-      "verses": {}
-    },
-    {
-      "chapter": 20,
-      "summary": "While staying in Gerar, Abraham again misleads King Abimelech about Sarah being his sister, and God intervenes to protect Sarah and restore peace.",
-      "verses": {}
+      "chapter": 7,
+      "summary": "Noah's household and the animals enter the ark as rain pours for forty days and nights, rising high above the mountains until all living things on dry land perish.",
+      "verses": {
+        "1": "Then the LORD said to Noah, 'Go into the ark, you and all your household, because I have seen that you are righteous before me in this generation.",
+        "2": "Take with you seven pairs of every clean animal—a male and its mate—and one pair of every unclean animal—a male and its mate—",
+        "3": "and also seven pairs of birds of the sky—male and female—to keep their offspring alive across the whole earth.",
+        "4": "For seven days from now I will send rain on the earth for forty days and forty nights, and I will wipe out every living thing I have made from the face of the ground.'",
+        "5": "Noah did everything just as the LORD commanded him.",
+        "6": "Noah was six hundred years old when the floodwaters came over the earth.",
+        "7": "So Noah entered the ark—along with his sons, his wife, and his sons' wives—to escape the floodwaters.",
+        "8": "Clean animals, unclean animals, birds, and every creature that moves along the ground",
+        "9": "went into the ark with Noah in pairs, male and female, just as God had commanded Noah.",
+        "10": "After the seven days passed, the floodwaters came over the earth.",
+        "11": "In the six hundredth year of Noah's life, in the second month on the seventeenth day of the month, on that very day all the springs of the great deep burst open and the floodgates of the sky were opened.",
+        "12": "Heavy rain fell on the earth for forty days and forty nights.",
+        "13": "On that exact day Noah entered the ark, along with his sons Shem, Ham, and Japheth, Noah's wife, and the three wives of his sons,",
+        "14": "together with every wild beast according to its kind, all livestock according to their kinds, every creeping thing that moves on the earth according to its kind, and every bird according to its kind—every winged creature.",
+        "15": "Pairs of all flesh that had the breath of life went into the ark with Noah.",
+        "16": "Those that went in were male and female of all flesh, just as God had commanded him; then the LORD shut him in.",
+        "17": "The flood continued for forty days on the earth, and the waters rose and lifted the ark high above the ground.",
+        "18": "The waters surged and rose greatly on the earth, and the ark floated on the surface of the waters.",
+        "19": "The waters rose so powerfully on the earth that all the high mountains under the entire sky were covered.",
+        "20": "The waters rose fifteen cubits above the mountains, covering them.",
+        "21": "All living flesh that moved on the earth perished—birds, livestock, wild beasts, every swarming creature on the earth, and all human beings.",
+        "22": "Everything on dry land that had the breath of life in its nostrils died.",
+        "23": "Every living thing on the face of the earth was wiped out—humans, animals, creeping creatures, and birds of the sky—all wiped from the earth; only Noah and those with him in the ark remained.",
+        "24": "And the waters remained strong on the earth for one hundred and fifty days."
+      }
     }
   ]
 }
