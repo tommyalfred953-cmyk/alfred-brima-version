@@ -60,3 +60,61 @@
     }
   ]
 }
+{
+  "book": "Genesis",
+  "number": 1,
+  "testament": "Old Testament",
+  "chapterRange": "11-20",
+  "chapters": [
+    {
+      "chapter": 11,
+      "summary": "People unite to build a tower at Babel to make a name for themselves, God scatters them by mixing their languages, and the family line leads to Terah and Abram.",
+      "verses": {}
+    },
+    {
+      "chapter": 12,
+      "summary": "God calls Abram to leave his homeland for a new land with promises of blessing, and Abram and Sarai travel to Canaan and later experience hardship in Egypt.",
+      "verses": {}
+    },
+    {
+      "chapter": 13,
+      "summary": "Abram and Lot return from Egypt with large herds; to keep peace between their workers, they separate, and God reaffirms the land promise to Abram.",
+      "verses": {}
+    },
+    {
+      "chapter": 14,
+      "summary": "Regional kings go to war and capture Lot; Abram leads a rescue mission to bring Lot back and is blessed by Melchizedek, king of Salem and priest of God.",
+      "verses": {}
+    },
+    {
+      "chapter": 15,
+      "summary": "God reassures a concerned Abram with promises of descendants as numerous as the stars and makes a solemn covenant regarding his offspring and the land.",
+      "verses": {}
+    },
+    {
+      "chapter": 16,
+      "summary": "Sarai gives her servant Hagar to Abram to have a child; tension rises, Hagar flees into the wilderness where God's messenger meets her, and Ishmael is born.",
+      "verses": {}
+    },
+    {
+      "chapter": 17,
+      "summary": "God renews the covenant with Abram, changes his name to Abraham and Sarai's to Sarah, establishes circumcision as a sign, and promises a son named Isaac.",
+      "verses": {}
+    },
+    {
+      "chapter": 18,
+      "summary": "Three visitors arrive at Abraham's camp, repeat the promise of a son for Sarah, and Abraham pleads with God for mercy on righteous people in Sodom.",
+      "verses": {}
+    },
+    {
+      "chapter": 19,
+      "summary": "Two messengers warn Lot to flee Sodom before fire and sulfur destroy Sodom and Gomorrah; Lot's family escapes, though his wife looks back and turns into a pillar of salt.",
+      "verses": {}
+    },
+    {
+      "chapter": 20,
+      "summary": "While staying in Gerar, Abraham again misleads King Abimelech about Sarah being his sister, and God intervenes to protect Sarah and restore peace.",
+      "verses": {}
+    }
+  ]
+}
