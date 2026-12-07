@@ -257,13 +257,18 @@
         };
 
         const NOTE_PREFIX = "abv_personal_note_v1_";
+        const BIBLE_JSON_PATHS = ["./simple-bible.json", "./genesis.json"];
         let localBibleData = null;
+        let hasAttemptedBibleFetch = false;
 
         async function getLocalBibleData() {
             if (localBibleData) return localBibleData;
-            for (const path of ["./simple-bible.json", "./genesis.json"]) {
+            if (hasAttemptedBibleFetch) return null;
+            hasAttemptedBibleFetch = true;
+
+            for (const path of BIBLE_JSON_PATHS) {
                 try {
-                    const res = await fetch(path);
+                    const res = await fetch(path, { cache: "no-store" });
                     if (res.ok) {
                         localBibleData = await res.json();
                         return localBibleData;
@@ -277,7 +282,7 @@
             if (!data) return null;
             const books = Array.isArray(data.books) ? data.books : (data.chapters ? [data] : []);
             const bookObj = books.find((b) => {
-                const bid = String(b.id || b.book || b.name || "").toLowerCase();
+                const bid = String(b.id || b.book || b.name || "").toLowerCase().trim();
                 return bid === bookId.toLowerCase() || bid === bookName.toLowerCase();
             });
             if (!bookObj || !Array.isArray(bookObj.chapters)) return null;
@@ -365,14 +370,31 @@
             `;
         }
 
+        function renderEmptyChapter(bookObj, chapterNum, loadedData) {
+            const container = document.getElementById("chapterContainer");
+            const statusMessage = loadedData
+                ? `${bookObj.name} Chapter ${chapterNum} is not in simple-bible.json yet.`
+                : `Could not load simple-bible.json from the site folder. Check that simple-bible.json is next to index.html and contains valid JSON.`;
+
+            container.innerHTML = `
+                <div class="border-b border-stone-100 pb-4 space-y-2">
+                    <p class="text-sm font-bold uppercase tracking-wider text-teal-700">
+                        ${bookObj.testament} • Alfred Brima Version
+                    </p>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-stone-900 leading-snug">
+                        ${bookObj.name} ${chapterNum}
+                    </h2>
+                </div>
+                <p class="text-lg font-bold text-stone-600 leading-relaxed">${statusMessage}</p>
+            `;
+        }
+
         async function loadChapter() {
             const bookId = document.getElementById("bookSelect").value;
             const chapter = document.getElementById("chapterSelect").value;
             const bookObj = BIBLE_BOOKS.find((b) => b.id === bookId) || BIBLE_BOOKS[0];
-            const container = document.getElementById("chapterContainer");
 
             loadPersonalNote();
-            container.innerHTML = "";
 
             const localData = await getLocalBibleData();
             const localChapter = findLocalChapter(localData, bookId, bookObj.name, chapter);
@@ -403,7 +425,10 @@
                     verseEntries,
                     builtin.summary || ""
                 );
+                return;
             }
+
+            renderEmptyChapter(bookObj, chapter, localData);
         }
 
         function prevChapter() {
