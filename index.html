@@ -7,6 +7,11 @@
     <title>Alfred Brima Version — All 66 Books (Genesis to Revelation)</title>
     <link rel="manifest" href="manifest.json">
     <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        * {
+            font-weight: 700 !important;
+        }
+    </style>
 </head>
 <body class="bg-stone-50 text-stone-900 min-h-screen antialiased font-bold">
     <div class="max-w-3xl mx-auto px-5 py-10 space-y-8">
@@ -29,7 +34,7 @@
                 </p>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 pt-5 border-t border-stone-100">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 pt-5 border-t border-stone-100">
                 <div class="space-y-2">
                     <label for="bookSelect" class="block text-sm font-bold text-stone-700">
                         Book
@@ -66,20 +71,6 @@
                         <option value="text-3xl leading-relaxed">Huge</option>
                     </select>
                 </div>
-
-                <div class="space-y-2">
-                    <label for="versionSelect" class="block text-sm font-bold text-stone-700">
-                        Fallback Reference
-                    </label>
-                    <select
-                        id="versionSelect"
-                        onchange="loadChapter()"
-                        class="w-full bg-stone-50 border border-stone-300 rounded-xl px-4 py-3 text-base font-bold text-stone-900"
-                    >
-                        <option value="en-kjv" selected>KJV Reference</option>
-                        <option value="en-asv">ASV Reference</option>
-                    </select>
-                </div>
             </div>
 
             <div class="flex flex-wrap items-center justify-between gap-4 pt-3">
@@ -101,9 +92,7 @@
         </header>
 
         <!-- Alfred Brima Version Chapter Reading -->
-        <main id="chapterContainer" class="bg-white border border-stone-200 rounded-2xl p-7 space-y-6 shadow-sm">
-            <p class="text-center text-stone-500 text-xl font-bold py-8">Loading chapter...</p>
-        </main>
+        <main id="chapterContainer" class="bg-white border border-stone-200 rounded-2xl p-7 space-y-6 shadow-sm"></main>
 
         <!-- Alfred Brima Version Personal Study Notes -->
         <section class="bg-teal-50/70 border border-teal-200 rounded-2xl p-7 space-y-5 shadow-sm">
@@ -351,7 +340,7 @@
             versesList.className = `space-y-6 font-bold text-stone-900 pt-2 ${sizeSelect.value}`;
         }
 
-        function renderVersesList(bookObj, chapterNum, labelText, versesArray, summaryText = "") {
+        function renderVersesList(bookObj, chapterNum, versesArray, summaryText = "") {
             const container = document.getElementById("chapterContainer");
             const sizeClass = document.getElementById("textSizeSelect")?.value || "text-2xl leading-loose";
             const summaryHtml = summaryText
@@ -361,7 +350,7 @@
             container.innerHTML = `
                 <div class="border-b border-stone-100 pb-4 space-y-2">
                     <p class="text-sm font-bold uppercase tracking-wider text-teal-700">
-                        ${bookObj.testament} • ${labelText}
+                        ${bookObj.testament} • Alfred Brima Version
                     </p>
                     <h2 class="text-2xl sm:text-3xl font-bold text-stone-900 leading-snug">
                         ${bookObj.name} ${chapterNum}
@@ -377,14 +366,13 @@
         }
 
         async function loadChapter() {
-            const version = document.getElementById("versionSelect").value;
             const bookId = document.getElementById("bookSelect").value;
             const chapter = document.getElementById("chapterSelect").value;
             const bookObj = BIBLE_BOOKS.find((b) => b.id === bookId) || BIBLE_BOOKS[0];
             const container = document.getElementById("chapterContainer");
 
             loadPersonalNote();
-            container.innerHTML = `<p class="text-center text-stone-500 text-xl font-bold py-8">Loading ${bookObj.name} ${chapter}...</p>`;
+            container.innerHTML = "";
 
             const localData = await getLocalBibleData();
             const localChapter = findLocalChapter(localData, bookId, bookObj.name, chapter);
@@ -397,7 +385,6 @@
                 renderVersesList(
                     bookObj,
                     chapter,
-                    "Alfred Brima Version",
                     verseEntries,
                     localChapter.summary || ""
                 );
@@ -413,38 +400,9 @@
                 renderVersesList(
                     bookObj,
                     chapter,
-                    "Alfred Brima Version",
                     verseEntries,
                     builtin.summary || ""
                 );
-                return;
-            }
-
-            const url = `https://cdn.jsdelivr.net/gh/wldeh/bible-api/bibles/${version}/books/${bookId}/chapters/${chapter}.json`;
-
-            try {
-                const res = await fetch(url);
-                if (!res.ok) throw new Error(`HTTP ${res.status}`);
-                const data = await res.json();
-                const rawVerses = Array.isArray(data) ? data : (data.verses || []);
-
-                if (!rawVerses.length) {
-                    container.innerHTML = `<p class="text-xl font-bold text-stone-500">No verses found for this chapter.</p>`;
-                    return;
-                }
-
-                const verseEntries = rawVerses.map((v, idx) => ({
-                    num: v.verse ?? (idx + 1),
-                    text: String(v.text ?? "").trim()
-                }));
-
-                renderVersesList(bookObj, chapter, "Reference Passage", verseEntries);
-            } catch (err) {
-                container.innerHTML = `
-                    <p class="text-xl font-bold text-rose-700 leading-relaxed">
-                        Could not load verses right now (${err.message}). Your Alfred Brima Version notes below remain available.
-                    </p>
-                `;
             }
         }
 
