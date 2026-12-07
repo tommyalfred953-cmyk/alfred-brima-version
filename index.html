@@ -5,111 +5,127 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0f766e">
     <title>Alfred Brima Version — All 66 Books (Genesis to Revelation)</title>
+    <link rel="manifest" href="manifest.json">
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="bg-stone-50 text-stone-900 min-h-screen antialiased">
-    <div class="max-w-3xl mx-auto px-4 py-8 space-y-6">
-        <header class="bg-white border border-stone-200 rounded-2xl p-6 space-y-4 shadow-sm">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-                <span class="text-xs font-bold uppercase tracking-widest text-teal-700">
+<body class="bg-stone-50 text-stone-900 min-h-screen antialiased font-bold">
+    <div class="max-w-3xl mx-auto px-5 py-10 space-y-8">
+        <header class="bg-white border border-stone-200 rounded-2xl p-7 space-y-6 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-4 pb-2 border-b border-stone-100">
+                <span class="text-sm font-bold uppercase tracking-wider text-teal-700">
                     Alfred Brima Version • Genesis to Revelation (66 Books)
                 </span>
-                <span id="testamentBadge" class="text-xs font-semibold px-2.5 py-1 rounded-full bg-teal-50 text-teal-800">
-                    New Testament
+                <span id="testamentBadge" class="text-sm font-bold px-3.5 py-1.5 rounded-full bg-teal-50 text-teal-800">
+                    Old Testament
                 </span>
             </div>
 
-            <div class="space-y-1">
-                <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-stone-900">
+            <div class="space-y-3">
+                <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-stone-900 leading-snug">
                     Alfred Brima Version — Holy Bible
                 </h1>
-                <p class="text-sm text-stone-600">
-                    Simple, everyday English study &amp; paraphrase edition across all Old and New Testament books.
+                <p class="text-base sm:text-lg font-bold text-stone-600 leading-relaxed">
+                    Very simple, everyday English edition written in fresh, clear words across all 66 books.
                 </p>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 border-t border-stone-100">
-                <div>
-                    <label for="versionSelect" class="block text-xs font-semibold text-stone-600 mb-1">
-                        Reference Text
-                    </label>
-                    <select
-                        id="versionSelect"
-                        onchange="loadChapter()"
-                        class="w-full bg-stone-50 border border-stone-300 rounded-xl px-3 py-2 text-xs font-semibold text-stone-800"
-                    >
-                        <option value="en-kjv" selected>Public Domain KJV Reference</option>
-                        <option value="en-asv">Public Domain ASV Reference</option>
-                    </select>
-                </div>
-
-                <div>
-                    <label for="bookSelect" class="block text-xs font-semibold text-stone-600 mb-1">
-                        Book (Old &amp; New Testament)
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 pt-5 border-t border-stone-100">
+                <div class="space-y-2">
+                    <label for="bookSelect" class="block text-sm font-bold text-stone-700">
+                        Book
                     </label>
                     <select
                         id="bookSelect"
                         onchange="onBookChange()"
-                        class="w-full bg-stone-50 border border-stone-300 rounded-xl px-3 py-2 text-xs font-semibold text-stone-800"
+                        class="w-full bg-stone-50 border border-stone-300 rounded-xl px-4 py-3 text-base font-bold text-stone-900"
                     ></select>
                 </div>
 
-                <div>
-                    <label for="chapterSelect" class="block text-xs font-semibold text-stone-600 mb-1">
+                <div class="space-y-2">
+                    <label for="chapterSelect" class="block text-sm font-bold text-stone-700">
                         Chapter
                     </label>
                     <select
                         id="chapterSelect"
                         onchange="loadChapter()"
-                        class="w-full bg-stone-50 border border-stone-300 rounded-xl px-3 py-2 text-xs font-semibold text-stone-800"
+                        class="w-full bg-stone-50 border border-stone-300 rounded-xl px-4 py-3 text-base font-bold text-stone-900"
                     ></select>
+                </div>
+
+                <div class="space-y-2">
+                    <label for="textSizeSelect" class="block text-sm font-bold text-stone-700">
+                        Text Size
+                    </label>
+                    <select
+                        id="textSizeSelect"
+                        onchange="applyTextSize()"
+                        class="w-full bg-stone-50 border border-stone-300 rounded-xl px-4 py-3 text-base font-bold text-stone-900"
+                    >
+                        <option value="text-xl leading-loose">Large</option>
+                        <option value="text-2xl leading-loose" selected>Extra Large</option>
+                        <option value="text-3xl leading-relaxed">Huge</option>
+                    </select>
+                </div>
+
+                <div class="space-y-2">
+                    <label for="versionSelect" class="block text-sm font-bold text-stone-700">
+                        Fallback Reference
+                    </label>
+                    <select
+                        id="versionSelect"
+                        onchange="loadChapter()"
+                        class="w-full bg-stone-50 border border-stone-300 rounded-xl px-4 py-3 text-base font-bold text-stone-900"
+                    >
+                        <option value="en-kjv" selected>KJV Reference</option>
+                        <option value="en-asv">ASV Reference</option>
+                    </select>
                 </div>
             </div>
 
-            <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+            <div class="flex flex-wrap items-center justify-between gap-4 pt-3">
                 <button
                     type="button"
                     onclick="prevChapter()"
-                    class="text-xs font-semibold px-3.5 py-2 rounded-xl bg-stone-100 text-stone-800 hover:bg-stone-200 transition"
+                    class="text-base font-bold px-5 py-3 rounded-xl bg-stone-100 text-stone-900 hover:bg-stone-200 transition"
                 >
                     ← Previous Chapter
                 </button>
                 <button
                     type="button"
                     onclick="nextChapter()"
-                    class="text-xs font-semibold px-3.5 py-2 rounded-xl bg-teal-700 text-white hover:bg-teal-800 transition"
+                    class="text-base font-bold px-5 py-3 rounded-xl bg-teal-700 text-white hover:bg-teal-800 transition"
                 >
                     Next Chapter →
                 </button>
             </div>
         </header>
 
-        <!-- Alfred Brima Version Simple-English Paraphrase & Notes -->
-        <section class="bg-teal-50/70 border border-teal-200 rounded-2xl p-6 space-y-3 shadow-sm">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-                <h2 class="text-base font-bold text-teal-950">
-                    Alfred Brima Version — Simple English Reading &amp; Notes
+        <!-- Alfred Brima Version Chapter Reading -->
+        <main id="chapterContainer" class="bg-white border border-stone-200 rounded-2xl p-7 space-y-6 shadow-sm">
+            <p class="text-center text-stone-500 text-xl font-bold py-8">Loading chapter...</p>
+        </main>
+
+        <!-- Alfred Brima Version Personal Study Notes -->
+        <section class="bg-teal-50/70 border border-teal-200 rounded-2xl p-7 space-y-5 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+                <h2 class="text-xl sm:text-2xl font-bold text-teal-950 leading-snug">
+                    Alfred Brima Version — Personal Study Notes
                 </h2>
-                <span class="text-[11px] font-semibold text-teal-800">Saved Automatically</span>
+                <span class="text-sm font-bold text-teal-800">Saved Automatically</span>
             </div>
-            <p class="text-xs text-stone-700">
-                Plain, easy-to-read English summary, paraphrase, or personal note for this chapter.
+            <p class="text-base font-bold text-stone-700 leading-relaxed">
+                Write your own thoughts, prayers, or study notes for this chapter.
             </p>
             <textarea
                 id="personalNoteInput"
                 rows="5"
                 oninput="savePersonalNote()"
-                placeholder="Write simple, clear English text or takeaways for this chapter..."
-                class="w-full bg-white border border-teal-200 rounded-xl p-3 text-sm text-stone-900 leading-relaxed focus:outline-none focus:border-teal-700"
+                placeholder="Write your personal notes for this chapter..."
+                class="w-full bg-white border border-teal-200 rounded-xl p-4 text-xl font-bold text-stone-900 leading-loose focus:outline-none focus:border-teal-700"
             ></textarea>
         </section>
 
-        <!-- Reference Scripture Chapter -->
-        <main id="chapterContainer" class="bg-white border border-stone-200 rounded-2xl p-6 space-y-4 shadow-sm">
-            <p class="text-center text-stone-500 text-sm py-8">Loading chapter...</p>
-        </main>
-
-        <footer class="text-center text-xs text-stone-400 pt-2">
+        <footer class="text-center text-sm font-bold text-stone-500 pt-4 pb-2">
             Alfred Brima Version • Complete 66-Book Bible (Genesis to Revelation)
         </footer>
     </div>
@@ -187,13 +203,97 @@
             { id: "revelation", name: "Revelation", chapters: 22, testament: "New Testament" }
         ];
 
-        const STARTER_SIMPLE_ENGLISH = {
-            "genesis_1": "God created the heavens and the earth. Light, sky, land, seas, plants, sun, moon, stars, sea creatures, birds, land animals, and human beings came into being by God's word. God saw that everything He made was good and gave humans care over the earth.",
-            "psalms_23": "God takes care of His people like a good shepherd. Even in hard or scary times, He guides them, gives them rest and strength, and stays with them every day of their lives.",
-            "john_3": "Jesus explains that a person must be born again spiritually to enter God's kingdom. God loved the world so much that He sent His one and only Son so anyone who believes in Him can have eternal life instead of being lost."
+        const BUILTIN_ABV_GENESIS = {
+            "8": {
+                summary: "God remembers Noah and all the animals in the big boat, dries the earth, leads Noah out to thank God, and promises never again to wipe out all living things with a flood.",
+                verses: {
+                    "1": "God did not forget Noah or any of the wild and tame animals inside the big boat with him, so God sent a steady wind across the earth, and the floodwaters started going down.",
+                    "2": "The deep water springs under the ground and the rain windows in the sky were closed up, and the heavy rain stopped falling.",
+                    "3": "Day after day the water kept draining off the land, and after one hundred and fifty days the water had dropped low.",
+                    "4": "On the seventeenth day of the seventh month, the big boat came to rest on the mountains of Ararat.",
+                    "5": "The water kept going down until the tenth month, and on the first day of that month the tops of the mountains came into view.",
+                    "6": "Forty days later, Noah opened the window he had built into the big boat.",
+                    "7": "He sent out a raven, and it kept flying back and forth until the water dried up from the earth.",
+                    "8": "Next, Noah sent out a dove to check if the water had gone down off the ground.",
+                    "9": "The dove could not find a dry place to land because water still covered the whole earth, so it flew back to Noah at the boat, and Noah reached out his hand and brought it inside.",
+                    "10": "Noah waited another seven days and sent the dove out from the boat again.",
+                    "11": "That evening the dove came back to him carrying a fresh olive leaf in its beak, so Noah knew the water had gone down on the earth.",
+                    "12": "He waited seven more days and sent the dove out once more, and this time it did not come back to him.",
+                    "13": "In Noah's six hundred and first year, on the first day of the first month, the floodwater had dried up from the earth; Noah pulled back the covering on the big boat, looked out, and saw that the ground was dry.",
+                    "14": "By the twenty-seventh day of the second month, the whole earth was completely dry.",
+                    "15": "Then God spoke to Noah and said,",
+                    "16": "'Come out of the big boat—you, your wife, your sons, and your sons' wives with you.",
+                    "17": "Bring out every living creature with you—birds, tame animals, and every creeping thing that moves on the ground—so they can spread over the earth, have many young ones, and fill the earth.'",
+                    "18": "So Noah came out, along with his sons, his wife, and his sons' wives.",
+                    "19": "Every wild animal, every creeping creature, every bird, and everything that moves on the earth came out of the big boat group by group.",
+                    "20": "Then Noah built an altar to the LORD, took some of every clean animal and clean bird, and offered burnt gifts on the altar.",
+                    "21": "The LORD smelled the pleasing offering and said in his heart, 'I will never again put a curse on the ground because of people, even though people's thoughts are evil from youth; and I will never again strike down every living thing as I just did.",
+                    "22": "As long as the earth stays here, planting time and harvest time, cold and heat, summer and winter, and day and night will never stop.'"
+                }
+            },
+            "9": {
+                summary: "God blesses Noah and his sons, sets rules for life and bloodshed, gives the rainbow as a lasting flood promise, and records Noah's later family story.",
+                verses: {
+                    "1": "God blessed Noah and his sons and told them, 'Have many children, fill the earth, and grow in number.",
+                    "2": "Every wild beast of the earth, every bird of the sky, everything that moves along the ground, and all the fish in the sea will fear you and respect you, because I have placed them in your care.",
+                    "3": "Every living creature that moves around can be food for you; just as I gave you green plants earlier, I now give you all of these.",
+                    "4": "Only do not eat meat that still has its lifeblood in it.",
+                    "5": "I will also demand an answer for your lifeblood: I will hold every animal and every person responsible for taking a human life.",
+                    "6": "Whoever sheds human blood will have their blood shed by people, because God made human beings in God's own image.",
+                    "7": "As for you, have many children and multiply; spread across the earth and grow in number.'",
+                    "8": "Then God spoke to Noah and to his sons with him, saying,",
+                    "9": "'Listen carefully: I am making my promise and agreement with you, with your children after you,",
+                    "10": "and with every living creature with you—birds, tame animals, and every wild animal on the earth that came out of the big boat with you.",
+                    "11": "I set up my agreement with you: never again will all living things be wiped out by floodwaters, and never again will a flood come to destroy the earth.'",
+                    "12": "And God added, 'This is the sign of the agreement I am making between me, you, and every living creature with you for all future generations:",
+                    "13": "I am placing my rainbow in the clouds, and it will be a sign of the agreement between me and the earth.",
+                    "14": "Whenever I bring clouds over the earth and the rainbow appears in the clouds,",
+                    "15": "I will remember my agreement between me, you, and every living creature of every kind, and floodwaters will never again become a flood to wipe out all life.",
+                    "16": "When the rainbow is in the clouds, I will see it and remember the never-ending agreement between God and every living creature on the earth.'",
+                    "17": "God said to Noah, 'This rainbow is the sign of the agreement I have set up between me and all life on the earth.'",
+                    "18": "Noah's sons who came out of the big boat were Shem, Ham, and Japheth—and Ham was the father of Canaan.",
+                    "19": "Those three were Noah's sons, and from them people spread out across the whole earth.",
+                    "20": "Noah began to farm the soil and planted a vineyard.",
+                    "21": "He drank some of the wine, became drunk, and lay uncovered inside his tent.",
+                    "22": "Ham, the father of Canaan, saw his father uncovered and went outside to tell his two brothers.",
+                    "23": "Then Shem and Japheth took a cloak, laid it across both of their shoulders, walked backward, and covered their father while looking away so they would not see him uncovered.",
+                    "24": "When Noah woke up from his wine and learned what his youngest son had done to him,",
+                    "25": "he said, 'Cursed be Canaan; let him be the lowest servant to his brothers.'",
+                    "26": "And he said, 'Praise be to the LORD, the God of Shem; let Canaan be his servant.",
+                    "27": "May God give Japheth wide space, let him live in the tents of Shem, and let Canaan be his servant.'",
+                    "28": "After the flood, Noah lived three hundred and fifty years.",
+                    "29": "In total, Noah lived nine hundred and fifty years, and then he died."
+                }
+            }
         };
 
-        const NOTE_PREFIX = "abv_simple_note_v1_";
+        const NOTE_PREFIX = "abv_personal_note_v1_";
+        let localBibleData = null;
+
+        async function getLocalBibleData() {
+            if (localBibleData) return localBibleData;
+            for (const path of ["./simple-bible.json", "./genesis.json"]) {
+                try {
+                    const res = await fetch(path);
+                    if (res.ok) {
+                        localBibleData = await res.json();
+                        return localBibleData;
+                    }
+                } catch (_) {}
+            }
+            return null;
+        }
+
+        function findLocalChapter(data, bookId, bookName, chapterNum) {
+            if (!data) return null;
+            const books = Array.isArray(data.books) ? data.books : (data.chapters ? [data] : []);
+            const bookObj = books.find((b) => {
+                const bid = String(b.id || b.book || b.name || "").toLowerCase();
+                return bid === bookId.toLowerCase() || bid === bookName.toLowerCase();
+            });
+            if (!bookObj || !Array.isArray(bookObj.chapters)) return null;
+            return bookObj.chapters.find((c) => String(c.chapter) === String(chapterNum)) || null;
+        }
 
         function initSelectors() {
             const bookSelect = document.getElementById("bookSelect");
@@ -234,8 +334,7 @@
             const input = document.getElementById("personalNoteInput");
             if (!input) return;
             const key = getChapterKey();
-            const saved = localStorage.getItem(`${NOTE_PREFIX}${key}`);
-            input.value = saved !== null ? saved : (STARTER_SIMPLE_ENGLISH[key] || "");
+            input.value = localStorage.getItem(`${NOTE_PREFIX}${key}`) || "";
         }
 
         function savePersonalNote() {
@@ -243,6 +342,38 @@
             if (!input) return;
             const key = getChapterKey();
             localStorage.setItem(`${NOTE_PREFIX}${key}`, input.value);
+        }
+
+        function applyTextSize() {
+            const versesList = document.getElementById("versesList");
+            const sizeSelect = document.getElementById("textSizeSelect");
+            if (!versesList || !sizeSelect) return;
+            versesList.className = `space-y-6 font-bold text-stone-900 pt-2 ${sizeSelect.value}`;
+        }
+
+        function renderVersesList(bookObj, chapterNum, labelText, versesArray, summaryText = "") {
+            const container = document.getElementById("chapterContainer");
+            const sizeClass = document.getElementById("textSizeSelect")?.value || "text-2xl leading-loose";
+            const summaryHtml = summaryText
+                ? `<div class="bg-teal-50 border-l-4 border-teal-700 rounded-xl p-5 text-lg sm:text-xl font-bold text-stone-900 leading-relaxed">${summaryText}</div>`
+                : "";
+
+            container.innerHTML = `
+                <div class="border-b border-stone-100 pb-4 space-y-2">
+                    <p class="text-sm font-bold uppercase tracking-wider text-teal-700">
+                        ${bookObj.testament} • ${labelText}
+                    </p>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-stone-900 leading-snug">
+                        ${bookObj.name} ${chapterNum}
+                    </h2>
+                </div>
+                ${summaryHtml}
+                <div id="versesList" class="space-y-6 font-bold text-stone-900 pt-2 ${sizeClass}">
+                    ${versesArray.map((v) =>
+                        `<p class="pb-4 border-b border-stone-100 last:border-b-0"><span class="text-teal-700 mr-3">${v.num}</span>${v.text}</p>`
+                    ).join("")}
+                </div>
+            `;
         }
 
         async function loadChapter() {
@@ -253,7 +384,41 @@
             const container = document.getElementById("chapterContainer");
 
             loadPersonalNote();
-            container.innerHTML = `<p class="text-center text-stone-500 text-sm py-8">Loading ${bookObj.name} ${chapter}...</p>`;
+            container.innerHTML = `<p class="text-center text-stone-500 text-xl font-bold py-8">Loading ${bookObj.name} ${chapter}...</p>`;
+
+            const localData = await getLocalBibleData();
+            const localChapter = findLocalChapter(localData, bookId, bookObj.name, chapter);
+
+            if (localChapter && localChapter.verses && Object.keys(localChapter.verses).length > 0) {
+                const verseEntries = Array.isArray(localChapter.verses)
+                    ? localChapter.verses.map((text, idx) => ({ num: idx + 1, text: String(text ?? "").trim() }))
+                    : Object.entries(localChapter.verses).map(([num, text]) => ({ num, text: String(text ?? "").trim() }));
+
+                renderVersesList(
+                    bookObj,
+                    chapter,
+                    "Alfred Brima Version",
+                    verseEntries,
+                    localChapter.summary || ""
+                );
+                return;
+            }
+
+            if (bookId === "genesis" && BUILTIN_ABV_GENESIS[String(chapter)]) {
+                const builtin = BUILTIN_ABV_GENESIS[String(chapter)];
+                const verseEntries = Object.entries(builtin.verses).map(([num, text]) => ({
+                    num,
+                    text: String(text ?? "").trim()
+                }));
+                renderVersesList(
+                    bookObj,
+                    chapter,
+                    "Alfred Brima Version",
+                    verseEntries,
+                    builtin.summary || ""
+                );
+                return;
+            }
 
             const url = `https://cdn.jsdelivr.net/gh/wldeh/bible-api/bibles/${version}/books/${bookId}/chapters/${chapter}.json`;
 
@@ -261,32 +426,23 @@
                 const res = await fetch(url);
                 if (!res.ok) throw new Error(`HTTP ${res.status}`);
                 const data = await res.json();
-                const verses = Array.isArray(data) ? data : (data.verses || []);
+                const rawVerses = Array.isArray(data) ? data : (data.verses || []);
 
-                if (!verses.length) {
-                    container.innerHTML = `<p class="text-sm text-stone-500">No verses found for this chapter.</p>`;
+                if (!rawVerses.length) {
+                    container.innerHTML = `<p class="text-xl font-bold text-stone-500">No verses found for this chapter.</p>`;
                     return;
                 }
 
-                container.innerHTML = `
-                    <div class="border-b border-stone-100 pb-3">
-                        <p class="text-xs font-bold uppercase tracking-wider text-teal-700">
-                            ${bookObj.testament} • Reference Passage
-                        </p>
-                        <h2 class="text-xl font-bold text-stone-900">${bookObj.name} ${chapter}</h2>
-                    </div>
-                    <div class="space-y-2.5 text-sm sm:text-base text-stone-800 leading-relaxed">
-                        ${verses.map((v, idx) => {
-                            const num = v.verse ?? (idx + 1);
-                            const text = String(v.text ?? "").trim();
-                            return `<p><sup class="text-xs font-bold text-teal-700 mr-1.5">${num}</sup>${text}</p>`;
-                        }).join("")}
-                    </div>
-                `;
+                const verseEntries = rawVerses.map((v, idx) => ({
+                    num: v.verse ?? (idx + 1),
+                    text: String(v.text ?? "").trim()
+                }));
+
+                renderVersesList(bookObj, chapter, "Reference Passage", verseEntries);
             } catch (err) {
                 container.innerHTML = `
-                    <p class="text-sm text-rose-700">
-                        Could not load reference verses right now (${err.message}). Your Alfred Brima Version notes above remain available.
+                    <p class="text-xl font-bold text-rose-700 leading-relaxed">
+                        Could not load verses right now (${err.message}). Your Alfred Brima Version notes below remain available.
                     </p>
                 `;
             }
@@ -308,6 +464,12 @@
                 chSelect.value = String(current + 1);
                 loadChapter();
             }
+        }
+
+        if ("serviceWorker" in navigator) {
+            window.addEventListener("load", () => {
+                navigator.serviceWorker.register("./sw.js").catch(() => {});
+            });
         }
 
         initSelectors();
