@@ -1,0 +1,5416 @@
+{
+  "book": "Numbers",
+  "version": "Alfred Brima Version (ABV)",
+  "total_chapters": 36,
+  "total_verses": 1288,
+  "parts_combined": [
+    "Part 1",
+    "Part 2"
+  ],
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "The First Census of Israel",
+      "verse_count": 54,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 1:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 1:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 1:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 1:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 1:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 1:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 1:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 1:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 1:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 1:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 1:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 1:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 1:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 1:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 1:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 1:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 1:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 1:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 1:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 1:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 1:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 1:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 1:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 1:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 1:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 1:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 1:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 1:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 1:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Numbers 1:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Numbers 1:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Numbers 1:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Numbers 1:33 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 34,
+          "text": "[Numbers 1:34 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 35,
+          "text": "[Numbers 1:35 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 36,
+          "text": "[Numbers 1:36 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 37,
+          "text": "[Numbers 1:37 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 38,
+          "text": "[Numbers 1:38 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 39,
+          "text": "[Numbers 1:39 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 40,
+          "text": "[Numbers 1:40 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 41,
+          "text": "[Numbers 1:41 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 42,
+          "text": "[Numbers 1:42 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 43,
+          "text": "[Numbers 1:43 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 44,
+          "text": "[Numbers 1:44 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 45,
+          "text": "[Numbers 1:45 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 46,
+          "text": "[Numbers 1:46 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 47,
+          "text": "[Numbers 1:47 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 48,
+          "text": "[Numbers 1:48 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 49,
+          "text": "[Numbers 1:49 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 50,
+          "text": "[Numbers 1:50 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 51,
+          "text": "[Numbers 1:51 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 52,
+          "text": "[Numbers 1:52 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 53,
+          "text": "[Numbers 1:53 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 54,
+          "text": "[Numbers 1:54 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "title": "Arrangement of the Tribal Camps",
+      "verse_count": 34,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 2:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 2:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 2:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 2:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 2:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 2:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 2:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 2:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 2:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 2:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 2:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 2:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 2:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 2:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 2:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 2:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 2:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 2:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 2:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 2:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 2:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 2:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 2:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 2:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 2:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 2:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 2:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 2:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 2:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Numbers 2:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Numbers 2:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Numbers 2:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Numbers 2:33 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 34,
+          "text": "[Numbers 2:34 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "title": "Duties and Census of the Levites",
+      "verse_count": 51,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 3:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 3:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 3:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 3:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 3:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 3:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 3:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 3:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 3:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 3:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 3:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 3:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 3:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 3:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 3:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 3:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 3:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 3:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 3:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 3:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 3:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 3:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 3:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 3:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 3:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 3:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 3:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 3:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 3:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Numbers 3:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Numbers 3:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Numbers 3:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Numbers 3:33 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 34,
+          "text": "[Numbers 3:34 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 35,
+          "text": "[Numbers 3:35 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 36,
+          "text": "[Numbers 3:36 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 37,
+          "text": "[Numbers 3:37 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 38,
+          "text": "[Numbers 3:38 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 39,
+          "text": "[Numbers 3:39 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 40,
+          "text": "[Numbers 3:40 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 41,
+          "text": "[Numbers 3:41 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 42,
+          "text": "[Numbers 3:42 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 43,
+          "text": "[Numbers 3:43 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 44,
+          "text": "[Numbers 3:44 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 45,
+          "text": "[Numbers 3:45 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 46,
+          "text": "[Numbers 3:46 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 47,
+          "text": "[Numbers 3:47 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 48,
+          "text": "[Numbers 3:48 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 49,
+          "text": "[Numbers 3:49 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 50,
+          "text": "[Numbers 3:50 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 51,
+          "text": "[Numbers 3:51 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "title": "Duties of the Kohathites, Gershonites, and Merarites",
+      "verse_count": 49,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 4:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 4:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 4:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 4:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 4:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 4:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 4:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 4:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 4:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 4:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 4:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 4:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 4:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 4:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 4:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 4:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 4:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 4:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 4:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 4:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 4:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 4:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 4:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 4:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 4:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 4:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 4:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 4:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 4:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Numbers 4:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Numbers 4:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Numbers 4:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Numbers 4:33 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 34,
+          "text": "[Numbers 4:34 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 35,
+          "text": "[Numbers 4:35 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 36,
+          "text": "[Numbers 4:36 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 37,
+          "text": "[Numbers 4:37 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 38,
+          "text": "[Numbers 4:38 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 39,
+          "text": "[Numbers 4:39 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 40,
+          "text": "[Numbers 4:40 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 41,
+          "text": "[Numbers 4:41 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 42,
+          "text": "[Numbers 4:42 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 43,
+          "text": "[Numbers 4:43 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 44,
+          "text": "[Numbers 4:44 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 45,
+          "text": "[Numbers 4:45 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 46,
+          "text": "[Numbers 4:46 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 47,
+          "text": "[Numbers 4:47 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 48,
+          "text": "[Numbers 4:48 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 49,
+          "text": "[Numbers 4:49 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "title": "Purity Laws and the Test for Adultery",
+      "verse_count": 31,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 5:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 5:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 5:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 5:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 5:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 5:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 5:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 5:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 5:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 5:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 5:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 5:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 5:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 5:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 5:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 5:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 5:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 5:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 5:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 5:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 5:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 5:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 5:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 5:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 5:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 5:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 5:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 5:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 5:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Numbers 5:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Numbers 5:31 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "title": "The Nazirite Vow and the Priestly Blessing",
+      "verse_count": 27,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 6:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 6:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 6:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 6:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 6:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 6:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 6:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 6:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 6:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 6:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 6:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 6:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 6:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 6:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 6:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 6:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 6:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 6:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 6:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 6:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 6:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 6:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 6:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 6:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 6:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 6:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 6:27 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "title": "Offerings of the Tribal Leaders",
+      "verse_count": 89,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 7:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 7:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 7:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 7:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 7:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 7:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 7:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 7:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 7:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 7:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 7:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 7:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 7:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 7:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 7:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 7:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 7:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 7:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 7:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 7:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 7:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 7:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 7:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 7:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 7:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 7:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 7:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 7:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 7:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Numbers 7:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Numbers 7:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Numbers 7:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Numbers 7:33 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 34,
+          "text": "[Numbers 7:34 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 35,
+          "text": "[Numbers 7:35 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 36,
+          "text": "[Numbers 7:36 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 37,
+          "text": "[Numbers 7:37 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 38,
+          "text": "[Numbers 7:38 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 39,
+          "text": "[Numbers 7:39 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 40,
+          "text": "[Numbers 7:40 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 41,
+          "text": "[Numbers 7:41 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 42,
+          "text": "[Numbers 7:42 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 43,
+          "text": "[Numbers 7:43 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 44,
+          "text": "[Numbers 7:44 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 45,
+          "text": "[Numbers 7:45 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 46,
+          "text": "[Numbers 7:46 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 47,
+          "text": "[Numbers 7:47 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 48,
+          "text": "[Numbers 7:48 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 49,
+          "text": "[Numbers 7:49 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 50,
+          "text": "[Numbers 7:50 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 51,
+          "text": "[Numbers 7:51 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 52,
+          "text": "[Numbers 7:52 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 53,
+          "text": "[Numbers 7:53 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 54,
+          "text": "[Numbers 7:54 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 55,
+          "text": "[Numbers 7:55 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 56,
+          "text": "[Numbers 7:56 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 57,
+          "text": "[Numbers 7:57 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 58,
+          "text": "[Numbers 7:58 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 59,
+          "text": "[Numbers 7:59 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 60,
+          "text": "[Numbers 7:60 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 61,
+          "text": "[Numbers 7:61 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 62,
+          "text": "[Numbers 7:62 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 63,
+          "text": "[Numbers 7:63 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 64,
+          "text": "[Numbers 7:64 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 65,
+          "text": "[Numbers 7:65 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 66,
+          "text": "[Numbers 7:66 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 67,
+          "text": "[Numbers 7:67 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 68,
+          "text": "[Numbers 7:68 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 69,
+          "text": "[Numbers 7:69 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 70,
+          "text": "[Numbers 7:70 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 71,
+          "text": "[Numbers 7:71 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 72,
+          "text": "[Numbers 7:72 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 73,
+          "text": "[Numbers 7:73 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 74,
+          "text": "[Numbers 7:74 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 75,
+          "text": "[Numbers 7:75 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 76,
+          "text": "[Numbers 7:76 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 77,
+          "text": "[Numbers 7:77 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 78,
+          "text": "[Numbers 7:78 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 79,
+          "text": "[Numbers 7:79 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 80,
+          "text": "[Numbers 7:80 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 81,
+          "text": "[Numbers 7:81 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 82,
+          "text": "[Numbers 7:82 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 83,
+          "text": "[Numbers 7:83 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 84,
+          "text": "[Numbers 7:84 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 85,
+          "text": "[Numbers 7:85 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 86,
+          "text": "[Numbers 7:86 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 87,
+          "text": "[Numbers 7:87 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 88,
+          "text": "[Numbers 7:88 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 89,
+          "text": "[Numbers 7:89 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "title": "Setting Up the Lampstand and Cleansing the Levites",
+      "verse_count": 26,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 8:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 8:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 8:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 8:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 8:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 8:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 8:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 8:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 8:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 8:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 8:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 8:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 8:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 8:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 8:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 8:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 8:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 8:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 8:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 8:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 8:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 8:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 8:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 8:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 8:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 8:26 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "title": "The Second Passover and Guidance by the Cloud",
+      "verse_count": 23,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 9:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 9:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 9:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 9:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 9:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 9:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 9:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 9:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 9:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 9:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 9:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 9:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 9:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 9:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 9:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 9:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 9:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 9:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 9:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 9:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 9:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 9:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 9:23 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "title": "The Silver Trumpets and Departure from Sinai",
+      "verse_count": 36,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 10:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 10:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 10:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 10:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 10:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 10:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 10:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 10:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 10:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 10:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 10:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 10:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 10:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 10:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 10:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 10:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 10:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 10:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 10:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 10:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 10:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 10:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 10:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 10:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 10:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 10:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 10:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 10:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 10:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Numbers 10:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Numbers 10:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Numbers 10:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Numbers 10:33 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 34,
+          "text": "[Numbers 10:34 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 35,
+          "text": "[Numbers 10:35 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 36,
+          "text": "[Numbers 10:36 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "title": "Complaints in the Desert and the Seventy Elders",
+      "verse_count": 35,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 11:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 11:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 11:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 11:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 11:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 11:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 11:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 11:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 11:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 11:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 11:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 11:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 11:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 11:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 11:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 11:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 11:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 11:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 11:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 11:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 11:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 11:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 11:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 11:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 11:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 11:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 11:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 11:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 11:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Numbers 11:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Numbers 11:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Numbers 11:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Numbers 11:33 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 34,
+          "text": "[Numbers 11:34 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 35,
+          "text": "[Numbers 11:35 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "title": "Miriam and Aaron Oppose Moses",
+      "verse_count": 16,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 12:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 12:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 12:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 12:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 12:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 12:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 12:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 12:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 12:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 12:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 12:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 12:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 12:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 12:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 12:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 12:16 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 13,
+      "title": "Spies Sent into Canaan",
+      "verse_count": 33,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 13:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 13:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 13:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 13:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 13:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 13:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 13:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 13:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 13:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 13:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 13:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 13:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 13:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 13:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 13:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 13:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 13:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 13:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 13:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 13:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 13:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 13:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 13:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 13:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 13:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 13:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 13:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 13:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 13:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Numbers 13:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Numbers 13:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Numbers 13:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Numbers 13:33 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 14,
+      "title": "The People Rebel and Forty Years of Wandering",
+      "verse_count": 45,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 14:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 14:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 14:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 14:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 14:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 14:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 14:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 14:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 14:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 14:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 14:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 14:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 14:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 14:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 14:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 14:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 14:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 14:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 14:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 14:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 14:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 14:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 14:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 14:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 14:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 14:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 14:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 14:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 14:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Numbers 14:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Numbers 14:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Numbers 14:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Numbers 14:33 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 34,
+          "text": "[Numbers 14:34 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 35,
+          "text": "[Numbers 14:35 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 36,
+          "text": "[Numbers 14:36 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 37,
+          "text": "[Numbers 14:37 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 38,
+          "text": "[Numbers 14:38 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 39,
+          "text": "[Numbers 14:39 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 40,
+          "text": "[Numbers 14:40 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 41,
+          "text": "[Numbers 14:41 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 42,
+          "text": "[Numbers 14:42 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 43,
+          "text": "[Numbers 14:43 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 44,
+          "text": "[Numbers 14:44 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 45,
+          "text": "[Numbers 14:45 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 15,
+      "title": "Laws on Offerings, Sabbath Breaking, and Tassels",
+      "verse_count": 41,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 15:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 15:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 15:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 15:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 15:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 15:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 15:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 15:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 15:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 15:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 15:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 15:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 15:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 15:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 15:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 15:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 15:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 15:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 15:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 15:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 15:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 15:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 15:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 15:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 15:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 15:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 15:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 15:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 15:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Numbers 15:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Numbers 15:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Numbers 15:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Numbers 15:33 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 34,
+          "text": "[Numbers 15:34 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 35,
+          "text": "[Numbers 15:35 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 36,
+          "text": "[Numbers 15:36 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 37,
+          "text": "[Numbers 15:37 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 38,
+          "text": "[Numbers 15:38 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 39,
+          "text": "[Numbers 15:39 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 40,
+          "text": "[Numbers 15:40 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 41,
+          "text": "[Numbers 15:41 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 16,
+      "title": "Korah's Rebellion",
+      "verse_count": 50,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 16:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 16:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 16:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 16:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 16:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 16:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 16:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 16:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 16:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 16:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 16:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 16:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 16:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 16:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 16:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 16:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 16:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 16:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 16:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 16:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 16:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 16:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 16:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 16:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 16:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 16:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 16:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 16:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 16:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Numbers 16:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Numbers 16:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Numbers 16:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Numbers 16:33 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 34,
+          "text": "[Numbers 16:34 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 35,
+          "text": "[Numbers 16:35 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 36,
+          "text": "[Numbers 16:36 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 37,
+          "text": "[Numbers 16:37 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 38,
+          "text": "[Numbers 16:38 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 39,
+          "text": "[Numbers 16:39 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 40,
+          "text": "[Numbers 16:40 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 41,
+          "text": "[Numbers 16:41 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 42,
+          "text": "[Numbers 16:42 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 43,
+          "text": "[Numbers 16:43 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 44,
+          "text": "[Numbers 16:44 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 45,
+          "text": "[Numbers 16:45 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 46,
+          "text": "[Numbers 16:46 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 47,
+          "text": "[Numbers 16:47 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 48,
+          "text": "[Numbers 16:48 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 49,
+          "text": "[Numbers 16:49 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 50,
+          "text": "[Numbers 16:50 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 17,
+      "title": "Aaron's Budding Staff",
+      "verse_count": 13,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 17:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 17:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 17:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 17:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 17:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 17:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 17:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 17:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 17:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 17:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 17:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 17:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 17:13 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 18,
+      "title": "Duties and Portions of Priests and Levites",
+      "verse_count": 32,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 18:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 18:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 18:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 18:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 18:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 18:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 18:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 18:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 18:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 18:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 18:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 18:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 18:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 18:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 18:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 18:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 18:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 18:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 18:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 18:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 18:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 18:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 18:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 18:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 18:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 18:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 18:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 18:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 18:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Numbers 18:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Numbers 18:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Numbers 18:32 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 19,
+      "title": "The Red Heifer and Purification from Death",
+      "verse_count": 22,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 19:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 19:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 19:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 19:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 19:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 19:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 19:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 19:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 19:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 19:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 19:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 19:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 19:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 19:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 19:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 19:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 19:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 19:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 19:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 19:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 19:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 19:22 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 20,
+      "title": "Water from the Rock at Meribah and Death of Aaron",
+      "verse_count": 29,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 20:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 20:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 20:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 20:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 20:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 20:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 20:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 20:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 20:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 20:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 20:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 20:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 20:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 20:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 20:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 20:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 20:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 20:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 20:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 20:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 20:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 20:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 20:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 20:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 20:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 20:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 20:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 20:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 20:29 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 21,
+      "title": "Arad, the Bronze Serpent, and Victories Over Sihon and Og",
+      "verse_count": 35,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 21:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 21:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 21:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 21:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 21:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 21:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 21:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 21:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 21:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 21:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 21:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 21:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 21:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 21:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 21:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 21:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 21:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 21:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 21:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 21:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 21:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 21:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 21:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 21:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 21:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 21:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 21:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 21:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 21:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Numbers 21:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Numbers 21:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Numbers 21:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Numbers 21:33 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 34,
+          "text": "[Numbers 21:34 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 35,
+          "text": "[Numbers 21:35 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 22,
+      "title": "Balak Summons Balaam and Balaam's Donkey",
+      "verse_count": 41,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 22:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 22:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 22:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 22:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 22:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 22:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 22:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 22:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 22:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 22:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 22:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 22:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 22:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 22:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 22:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 22:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 22:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 22:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 22:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 22:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 22:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 22:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 22:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 22:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 22:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 22:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 22:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 22:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 22:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Numbers 22:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Numbers 22:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Numbers 22:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Numbers 22:33 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 34,
+          "text": "[Numbers 22:34 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 35,
+          "text": "[Numbers 22:35 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 36,
+          "text": "[Numbers 22:36 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 37,
+          "text": "[Numbers 22:37 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 38,
+          "text": "[Numbers 22:38 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 39,
+          "text": "[Numbers 22:39 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 40,
+          "text": "[Numbers 22:40 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 41,
+          "text": "[Numbers 22:41 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 23,
+      "title": "Balaam's First and Second Oracles",
+      "verse_count": 30,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 23:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 23:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 23:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 23:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 23:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 23:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 23:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 23:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 23:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 23:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 23:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 23:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 23:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 23:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 23:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 23:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 23:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 23:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 23:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 23:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 23:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 23:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 23:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 23:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 23:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 23:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 23:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 23:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 23:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Numbers 23:30 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 24,
+      "title": "Balaam's Third and Fourth Oracles",
+      "verse_count": 25,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 24:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 24:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 24:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 24:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 24:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 24:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 24:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 24:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 24:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 24:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 24:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 24:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 24:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 24:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 24:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 24:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 24:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 24:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 24:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 24:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 24:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 24:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 24:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 24:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 24:25 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 25,
+      "title": "Worship of Baal of Peor",
+      "verse_count": 18,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 25:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 25:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 25:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 25:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 25:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 25:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 25:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 25:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 25:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 25:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 25:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 25:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 25:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 25:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 25:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 25:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 25:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 25:18 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 26,
+      "title": "The Second Census of Israel",
+      "verse_count": 65,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 26:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 26:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 26:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 26:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 26:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 26:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 26:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 26:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 26:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 26:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 26:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 26:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 26:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 26:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 26:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 26:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 26:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 26:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 26:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 26:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 26:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 26:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 26:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 26:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 26:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 26:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 26:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 26:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 26:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Numbers 26:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Numbers 26:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Numbers 26:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Numbers 26:33 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 34,
+          "text": "[Numbers 26:34 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 35,
+          "text": "[Numbers 26:35 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 36,
+          "text": "[Numbers 26:36 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 37,
+          "text": "[Numbers 26:37 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 38,
+          "text": "[Numbers 26:38 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 39,
+          "text": "[Numbers 26:39 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 40,
+          "text": "[Numbers 26:40 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 41,
+          "text": "[Numbers 26:41 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 42,
+          "text": "[Numbers 26:42 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 43,
+          "text": "[Numbers 26:43 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 44,
+          "text": "[Numbers 26:44 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 45,
+          "text": "[Numbers 26:45 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 46,
+          "text": "[Numbers 26:46 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 47,
+          "text": "[Numbers 26:47 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 48,
+          "text": "[Numbers 26:48 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 49,
+          "text": "[Numbers 26:49 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 50,
+          "text": "[Numbers 26:50 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 51,
+          "text": "[Numbers 26:51 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 52,
+          "text": "[Numbers 26:52 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 53,
+          "text": "[Numbers 26:53 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 54,
+          "text": "[Numbers 26:54 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 55,
+          "text": "[Numbers 26:55 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 56,
+          "text": "[Numbers 26:56 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 57,
+          "text": "[Numbers 26:57 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 58,
+          "text": "[Numbers 26:58 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 59,
+          "text": "[Numbers 26:59 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 60,
+          "text": "[Numbers 26:60 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 61,
+          "text": "[Numbers 26:61 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 62,
+          "text": "[Numbers 26:62 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 63,
+          "text": "[Numbers 26:63 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 64,
+          "text": "[Numbers 26:64 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 65,
+          "text": "[Numbers 26:65 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 27,
+      "title": "Zelophehad's Daughters and Joshua Appointed Successor",
+      "verse_count": 23,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 27:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 27:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 27:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 27:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 27:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 27:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 27:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 27:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 27:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 27:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 27:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 27:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 27:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 27:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 27:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 27:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 27:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 27:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 27:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 27:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 27:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 27:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 27:23 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 28,
+      "title": "Daily, Sabbath, Monthly, and Festival Offerings",
+      "verse_count": 31,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 28:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 28:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 28:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 28:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 28:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 28:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 28:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 28:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 28:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 28:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 28:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 28:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 28:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 28:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 28:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 28:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 28:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 28:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 28:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 28:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 28:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 28:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 28:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 28:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 28:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 28:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 28:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 28:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 28:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Numbers 28:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Numbers 28:31 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 29,
+      "title": "Offerings for the Seventh Month Festivals",
+      "verse_count": 40,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 29:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 29:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 29:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 29:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 29:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 29:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 29:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 29:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 29:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 29:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 29:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 29:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 29:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 29:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 29:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 29:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 29:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 29:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 29:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 29:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 29:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 29:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 29:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 29:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 29:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 29:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 29:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 29:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 29:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Numbers 29:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Numbers 29:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Numbers 29:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Numbers 29:33 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 34,
+          "text": "[Numbers 29:34 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 35,
+          "text": "[Numbers 29:35 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 36,
+          "text": "[Numbers 29:36 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 37,
+          "text": "[Numbers 29:37 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 38,
+          "text": "[Numbers 29:38 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 39,
+          "text": "[Numbers 29:39 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 40,
+          "text": "[Numbers 29:40 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 30,
+      "title": "The Law of Vows",
+      "verse_count": 16,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 30:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 30:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 30:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 30:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 30:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 30:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 30:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 30:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 30:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 30:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 30:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 30:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 30:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 30:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 30:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 30:16 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 31,
+      "title": "Vengeance on Midian",
+      "verse_count": 54,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 31:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 31:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 31:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 31:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 31:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 31:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 31:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 31:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 31:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 31:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 31:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 31:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 31:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 31:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 31:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 31:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 31:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 31:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 31:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 31:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 31:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 31:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 31:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 31:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 31:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 31:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 31:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 31:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 31:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Numbers 31:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Numbers 31:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Numbers 31:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Numbers 31:33 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 34,
+          "text": "[Numbers 31:34 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 35,
+          "text": "[Numbers 31:35 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 36,
+          "text": "[Numbers 31:36 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 37,
+          "text": "[Numbers 31:37 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 38,
+          "text": "[Numbers 31:38 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 39,
+          "text": "[Numbers 31:39 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 40,
+          "text": "[Numbers 31:40 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 41,
+          "text": "[Numbers 31:41 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 42,
+          "text": "[Numbers 31:42 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 43,
+          "text": "[Numbers 31:43 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 44,
+          "text": "[Numbers 31:44 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 45,
+          "text": "[Numbers 31:45 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 46,
+          "text": "[Numbers 31:46 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 47,
+          "text": "[Numbers 31:47 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 48,
+          "text": "[Numbers 31:48 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 49,
+          "text": "[Numbers 31:49 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 50,
+          "text": "[Numbers 31:50 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 51,
+          "text": "[Numbers 31:51 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 52,
+          "text": "[Numbers 31:52 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 53,
+          "text": "[Numbers 31:53 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 54,
+          "text": "[Numbers 31:54 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 32,
+      "title": "Reuben, Gad, and Half of Manasseh Settle East of the Jordan",
+      "verse_count": 42,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 32:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 32:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 32:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 32:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 32:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 32:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 32:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 32:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 32:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 32:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 32:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 32:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 32:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 32:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 32:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 32:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 32:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 32:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 32:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 32:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 32:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 32:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 32:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 32:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 32:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 32:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 32:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 32:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 32:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Numbers 32:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Numbers 32:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Numbers 32:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Numbers 32:33 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 34,
+          "text": "[Numbers 32:34 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 35,
+          "text": "[Numbers 32:35 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 36,
+          "text": "[Numbers 32:36 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 37,
+          "text": "[Numbers 32:37 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 38,
+          "text": "[Numbers 32:38 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 39,
+          "text": "[Numbers 32:39 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 40,
+          "text": "[Numbers 32:40 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 41,
+          "text": "[Numbers 32:41 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 42,
+          "text": "[Numbers 32:42 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 33,
+      "title": "Stages of Israel's Journey from Egypt to Moab",
+      "verse_count": 56,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 33:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 33:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 33:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 33:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 33:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 33:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 33:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 33:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 33:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 33:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 33:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 33:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 33:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 33:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 33:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 33:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 33:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 33:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 33:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 33:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 33:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 33:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 33:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 33:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 33:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 33:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 33:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 33:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 33:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Numbers 33:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Numbers 33:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Numbers 33:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Numbers 33:33 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 34,
+          "text": "[Numbers 33:34 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 35,
+          "text": "[Numbers 33:35 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 36,
+          "text": "[Numbers 33:36 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 37,
+          "text": "[Numbers 33:37 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 38,
+          "text": "[Numbers 33:38 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 39,
+          "text": "[Numbers 33:39 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 40,
+          "text": "[Numbers 33:40 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 41,
+          "text": "[Numbers 33:41 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 42,
+          "text": "[Numbers 33:42 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 43,
+          "text": "[Numbers 33:43 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 44,
+          "text": "[Numbers 33:44 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 45,
+          "text": "[Numbers 33:45 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 46,
+          "text": "[Numbers 33:46 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 47,
+          "text": "[Numbers 33:47 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 48,
+          "text": "[Numbers 33:48 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 49,
+          "text": "[Numbers 33:49 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 50,
+          "text": "[Numbers 33:50 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 51,
+          "text": "[Numbers 33:51 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 52,
+          "text": "[Numbers 33:52 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 53,
+          "text": "[Numbers 33:53 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 54,
+          "text": "[Numbers 33:54 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 55,
+          "text": "[Numbers 33:55 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 56,
+          "text": "[Numbers 33:56 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 34,
+      "title": "Boundaries of the Land of Canaan",
+      "verse_count": 29,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 34:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 34:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 34:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 34:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 34:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 34:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 34:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 34:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 34:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 34:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 34:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 34:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 34:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 34:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 34:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 34:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 34:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 34:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 34:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 34:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 34:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 34:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 34:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 34:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 34:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 34:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 34:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 34:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 34:29 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 35,
+      "title": "Levitical Towns and Cities of Refuge",
+      "verse_count": 34,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 35:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 35:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 35:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 35:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 35:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 35:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 35:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 35:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 35:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 35:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 35:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 35:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 35:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Numbers 35:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Numbers 35:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Numbers 35:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Numbers 35:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Numbers 35:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Numbers 35:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Numbers 35:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Numbers 35:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Numbers 35:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Numbers 35:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Numbers 35:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Numbers 35:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Numbers 35:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Numbers 35:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Numbers 35:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Numbers 35:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Numbers 35:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Numbers 35:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Numbers 35:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Numbers 35:33 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 34,
+          "text": "[Numbers 35:34 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 36,
+      "title": "Marriage of Female Heirs",
+      "verse_count": 13,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Numbers 36:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Numbers 36:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Numbers 36:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Numbers 36:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Numbers 36:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Numbers 36:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Numbers 36:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Numbers 36:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Numbers 36:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Numbers 36:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Numbers 36:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Numbers 36:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Numbers 36:13 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    }
+  ]
+}
