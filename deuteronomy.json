@@ -1,0 +1,4086 @@
+{
+  "book": "Deuteronomy",
+  "version": "Alfred Brima Version (ABV)",
+  "total_chapters": 34,
+  "total_verses": 959,
+  "parts_combined": [
+    "Part 1",
+    "Part 2"
+  ],
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "The Command to Leave Horeb and Spies Sent from Kadesh",
+      "verse_count": 46,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 1:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 1:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 1:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 1:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 1:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 1:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 1:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 1:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 1:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 1:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 1:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 1:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 1:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 1:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 1:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 1:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 1:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 1:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 1:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 1:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 1:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 1:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Deuteronomy 1:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Deuteronomy 1:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Deuteronomy 1:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Deuteronomy 1:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Deuteronomy 1:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Deuteronomy 1:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Deuteronomy 1:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Deuteronomy 1:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Deuteronomy 1:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Deuteronomy 1:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Deuteronomy 1:33 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 34,
+          "text": "[Deuteronomy 1:34 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 35,
+          "text": "[Deuteronomy 1:35 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 36,
+          "text": "[Deuteronomy 1:36 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 37,
+          "text": "[Deuteronomy 1:37 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 38,
+          "text": "[Deuteronomy 1:38 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 39,
+          "text": "[Deuteronomy 1:39 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 40,
+          "text": "[Deuteronomy 1:40 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 41,
+          "text": "[Deuteronomy 1:41 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 42,
+          "text": "[Deuteronomy 1:42 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 43,
+          "text": "[Deuteronomy 1:43 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 44,
+          "text": "[Deuteronomy 1:44 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 45,
+          "text": "[Deuteronomy 1:45 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 46,
+          "text": "[Deuteronomy 1:46 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "title": "Wilderness Journey and Victories Over Sihon",
+      "verse_count": 37,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 2:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 2:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 2:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 2:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 2:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 2:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 2:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 2:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 2:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 2:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 2:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 2:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 2:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 2:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 2:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 2:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 2:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 2:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 2:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 2:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 2:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 2:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Deuteronomy 2:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Deuteronomy 2:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Deuteronomy 2:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Deuteronomy 2:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Deuteronomy 2:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Deuteronomy 2:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Deuteronomy 2:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Deuteronomy 2:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Deuteronomy 2:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Deuteronomy 2:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Deuteronomy 2:33 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 34,
+          "text": "[Deuteronomy 2:34 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 35,
+          "text": "[Deuteronomy 2:35 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 36,
+          "text": "[Deuteronomy 2:36 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 37,
+          "text": "[Deuteronomy 2:37 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "title": "Defeat of Og and Division of Transjordan",
+      "verse_count": 29,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 3:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 3:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 3:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 3:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 3:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 3:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 3:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 3:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 3:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 3:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 3:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 3:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 3:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 3:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 3:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 3:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 3:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 3:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 3:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 3:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 3:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 3:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Deuteronomy 3:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Deuteronomy 3:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Deuteronomy 3:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Deuteronomy 3:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Deuteronomy 3:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Deuteronomy 3:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Deuteronomy 3:29 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "title": "Call to Obedience and Warning Against Idolatry",
+      "verse_count": 49,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 4:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 4:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 4:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 4:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 4:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 4:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 4:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 4:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 4:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 4:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 4:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 4:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 4:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 4:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 4:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 4:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 4:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 4:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 4:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 4:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 4:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 4:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Deuteronomy 4:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Deuteronomy 4:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Deuteronomy 4:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Deuteronomy 4:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Deuteronomy 4:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Deuteronomy 4:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Deuteronomy 4:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Deuteronomy 4:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Deuteronomy 4:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Deuteronomy 4:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Deuteronomy 4:33 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 34,
+          "text": "[Deuteronomy 4:34 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 35,
+          "text": "[Deuteronomy 4:35 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 36,
+          "text": "[Deuteronomy 4:36 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 37,
+          "text": "[Deuteronomy 4:37 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 38,
+          "text": "[Deuteronomy 4:38 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 39,
+          "text": "[Deuteronomy 4:39 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 40,
+          "text": "[Deuteronomy 4:40 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 41,
+          "text": "[Deuteronomy 4:41 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 42,
+          "text": "[Deuteronomy 4:42 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 43,
+          "text": "[Deuteronomy 4:43 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 44,
+          "text": "[Deuteronomy 4:44 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 45,
+          "text": "[Deuteronomy 4:45 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 46,
+          "text": "[Deuteronomy 4:46 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 47,
+          "text": "[Deuteronomy 4:47 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 48,
+          "text": "[Deuteronomy 4:48 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 49,
+          "text": "[Deuteronomy 4:49 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "title": "The Covenant Renewed and the Ten Commandments",
+      "verse_count": 33,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 5:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 5:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 5:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 5:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 5:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 5:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 5:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 5:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 5:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 5:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 5:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 5:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 5:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 5:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 5:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 5:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 5:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 5:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 5:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 5:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 5:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 5:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Deuteronomy 5:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Deuteronomy 5:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Deuteronomy 5:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Deuteronomy 5:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Deuteronomy 5:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Deuteronomy 5:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Deuteronomy 5:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Deuteronomy 5:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Deuteronomy 5:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Deuteronomy 5:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Deuteronomy 5:33 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "title": "The Greatest Commandment and Teaching the Next Generation",
+      "verse_count": 25,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 6:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 6:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 6:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 6:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 6:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 6:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 6:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 6:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 6:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 6:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 6:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 6:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 6:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 6:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 6:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 6:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 6:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 6:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 6:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 6:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 6:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 6:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Deuteronomy 6:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Deuteronomy 6:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Deuteronomy 6:25 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "title": "Driving Out the Nations and Chosen to Be Holy",
+      "verse_count": 26,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 7:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 7:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 7:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 7:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 7:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 7:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 7:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 7:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 7:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 7:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 7:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 7:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 7:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 7:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 7:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 7:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 7:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 7:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 7:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 7:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 7:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 7:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Deuteronomy 7:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Deuteronomy 7:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Deuteronomy 7:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Deuteronomy 7:26 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "title": "Remembering the Lord in the Wilderness and in Plenty",
+      "verse_count": 20,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 8:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 8:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 8:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 8:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 8:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 8:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 8:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 8:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 8:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 8:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 8:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 8:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 8:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 8:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 8:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 8:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 8:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 8:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 8:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 8:20 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "title": "Not Because of Israel's Righteousness",
+      "verse_count": 29,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 9:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 9:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 9:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 9:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 9:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 9:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 9:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 9:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 9:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 9:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 9:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 9:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 9:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 9:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 9:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 9:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 9:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 9:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 9:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 9:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 9:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 9:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Deuteronomy 9:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Deuteronomy 9:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Deuteronomy 9:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Deuteronomy 9:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Deuteronomy 9:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Deuteronomy 9:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Deuteronomy 9:29 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "title": "New Stone Tablets and Revering the Lord",
+      "verse_count": 22,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 10:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 10:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 10:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 10:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 10:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 10:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 10:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 10:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 10:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 10:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 10:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 10:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 10:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 10:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 10:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 10:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 10:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 10:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 10:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 10:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 10:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 10:22 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "title": "Loving and Obeying the Lord for Blessing in the Land",
+      "verse_count": 32,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 11:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 11:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 11:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 11:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 11:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 11:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 11:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 11:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 11:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 11:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 11:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 11:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 11:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 11:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 11:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 11:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 11:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 11:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 11:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 11:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 11:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 11:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Deuteronomy 11:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Deuteronomy 11:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Deuteronomy 11:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Deuteronomy 11:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Deuteronomy 11:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Deuteronomy 11:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Deuteronomy 11:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Deuteronomy 11:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Deuteronomy 11:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Deuteronomy 11:32 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "title": "One Place of Worship and Rules for Eating Meat",
+      "verse_count": 32,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 12:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 12:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 12:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 12:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 12:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 12:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 12:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 12:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 12:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 12:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 12:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 12:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 12:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 12:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 12:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 12:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 12:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 12:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 12:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 12:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 12:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 12:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Deuteronomy 12:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Deuteronomy 12:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Deuteronomy 12:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Deuteronomy 12:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Deuteronomy 12:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Deuteronomy 12:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Deuteronomy 12:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Deuteronomy 12:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Deuteronomy 12:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Deuteronomy 12:32 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 13,
+      "title": "Testing False Prophets and Turning Away from Idolatry",
+      "verse_count": 18,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 13:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 13:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 13:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 13:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 13:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 13:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 13:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 13:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 13:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 13:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 13:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 13:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 13:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 13:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 13:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 13:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 13:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 13:18 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 14,
+      "title": "Clean and Unclean Foods and Laws on Tithes",
+      "verse_count": 29,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 14:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 14:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 14:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 14:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 14:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 14:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 14:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 14:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 14:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 14:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 14:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 14:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 14:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 14:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 14:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 14:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 14:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 14:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 14:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 14:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 14:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 14:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Deuteronomy 14:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Deuteronomy 14:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Deuteronomy 14:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Deuteronomy 14:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Deuteronomy 14:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Deuteronomy 14:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Deuteronomy 14:29 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 15,
+      "title": "The Seventh Year Cancellation of Debts and Firstborn Animals",
+      "verse_count": 23,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 15:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 15:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 15:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 15:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 15:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 15:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 15:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 15:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 15:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 15:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 15:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 15:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 15:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 15:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 15:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 15:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 15:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 15:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 15:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 15:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 15:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 15:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Deuteronomy 15:23 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 16,
+      "title": "Passover, Festival of Weeks, and Festival of Tabernacles",
+      "verse_count": 22,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 16:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 16:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 16:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 16:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 16:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 16:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 16:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 16:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 16:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 16:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 16:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 16:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 16:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 16:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 16:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 16:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 16:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 16:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 16:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 16:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 16:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 16:22 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 17,
+      "title": "Justice, Idolatry Penalties, Legal Cases, and Laws for Kings",
+      "verse_count": 20,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 17:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 17:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 17:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 17:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 17:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 17:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 17:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 17:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 17:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 17:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 17:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 17:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 17:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 17:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 17:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 17:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 17:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 17:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 17:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 17:20 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 18,
+      "title": "Portions for Priests and Levites and the Prophet Like Moses",
+      "verse_count": 22,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 18:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 18:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 18:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 18:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 18:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 18:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 18:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 18:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 18:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 18:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 18:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 18:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 18:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 18:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 18:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 18:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 18:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 18:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 18:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 18:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 18:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 18:22 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 19,
+      "title": "Cities of Refuge, Boundaries, and Witnesses",
+      "verse_count": 21,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 19:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 19:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 19:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 19:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 19:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 19:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 19:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 19:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 19:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 19:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 19:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 19:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 19:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 19:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 19:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 19:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 19:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 19:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 19:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 19:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 19:21 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 20,
+      "title": "Laws for Going to War",
+      "verse_count": 20,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 20:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 20:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 20:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 20:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 20:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 20:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 20:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 20:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 20:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 20:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 20:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 20:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 20:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 20:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 20:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 20:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 20:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 20:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 20:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 20:20 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 21,
+      "title": "Unsolved Murder, Captive Women, Firstborn Rights, and Rebellious Sons",
+      "verse_count": 23,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 21:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 21:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 21:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 21:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 21:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 21:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 21:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 21:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 21:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 21:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 21:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 21:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 21:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 21:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 21:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 21:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 21:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 21:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 21:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 21:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 21:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 21:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Deuteronomy 21:23 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 22,
+      "title": "Various Laws on Neighbors, Clothing, and Marriage",
+      "verse_count": 30,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 22:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 22:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 22:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 22:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 22:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 22:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 22:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 22:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 22:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 22:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 22:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 22:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 22:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 22:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 22:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 22:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 22:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 22:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 22:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 22:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 22:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 22:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Deuteronomy 22:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Deuteronomy 22:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Deuteronomy 22:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Deuteronomy 22:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Deuteronomy 22:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Deuteronomy 22:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Deuteronomy 22:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Deuteronomy 22:30 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 23,
+      "title": "Exclusion from the Assembly, Camp Purity, and Vows",
+      "verse_count": 25,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 23:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 23:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 23:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 23:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 23:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 23:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 23:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 23:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 23:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 23:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 23:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 23:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 23:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 23:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 23:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 23:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 23:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 23:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 23:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 23:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 23:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 23:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Deuteronomy 23:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Deuteronomy 23:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Deuteronomy 23:25 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 24,
+      "title": "Laws on Divorce, Marriage, and Caring for the Vulnerable",
+      "verse_count": 22,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 24:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 24:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 24:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 24:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 24:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 24:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 24:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 24:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 24:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 24:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 24:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 24:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 24:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 24:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 24:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 24:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 24:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 24:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 24:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 24:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 24:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 24:22 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 25,
+      "title": "Legal Disputes, Levitate Marriage, Weights, and Amalek",
+      "verse_count": 19,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 25:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 25:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 25:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 25:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 25:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 25:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 25:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 25:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 25:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 25:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 25:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 25:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 25:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 25:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 25:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 25:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 25:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 25:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 25:19 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 26,
+      "title": "Firstfruits and Tithes",
+      "verse_count": 19,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 26:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 26:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 26:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 26:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 26:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 26:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 26:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 26:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 26:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 26:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 26:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 26:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 26:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 26:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 26:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 26:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 26:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 26:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 26:19 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 27,
+      "title": "The Altar on Mount Ebal and Curses from Mount Ebal",
+      "verse_count": 26,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 27:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 27:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 27:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 27:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 27:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 27:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 27:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 27:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 27:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 27:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 27:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 27:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 27:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 27:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 27:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 27:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 27:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 27:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 27:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 27:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 27:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 27:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Deuteronomy 27:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Deuteronomy 27:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Deuteronomy 27:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Deuteronomy 27:26 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 28,
+      "title": "Blessings for Obedience and Curses for Disobedience",
+      "verse_count": 68,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 28:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 28:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 28:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 28:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 28:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 28:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 28:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 28:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 28:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 28:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 28:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 28:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 28:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 28:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 28:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 28:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 28:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 28:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 28:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 28:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 28:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 28:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Deuteronomy 28:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Deuteronomy 28:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Deuteronomy 28:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Deuteronomy 28:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Deuteronomy 28:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Deuteronomy 28:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Deuteronomy 28:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Deuteronomy 28:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Deuteronomy 28:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Deuteronomy 28:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Deuteronomy 28:33 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 34,
+          "text": "[Deuteronomy 28:34 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 35,
+          "text": "[Deuteronomy 28:35 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 36,
+          "text": "[Deuteronomy 28:36 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 37,
+          "text": "[Deuteronomy 28:37 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 38,
+          "text": "[Deuteronomy 28:38 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 39,
+          "text": "[Deuteronomy 28:39 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 40,
+          "text": "[Deuteronomy 28:40 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 41,
+          "text": "[Deuteronomy 28:41 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 42,
+          "text": "[Deuteronomy 28:42 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 43,
+          "text": "[Deuteronomy 28:43 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 44,
+          "text": "[Deuteronomy 28:44 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 45,
+          "text": "[Deuteronomy 28:45 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 46,
+          "text": "[Deuteronomy 28:46 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 47,
+          "text": "[Deuteronomy 28:47 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 48,
+          "text": "[Deuteronomy 28:48 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 49,
+          "text": "[Deuteronomy 28:49 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 50,
+          "text": "[Deuteronomy 28:50 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 51,
+          "text": "[Deuteronomy 28:51 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 52,
+          "text": "[Deuteronomy 28:52 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 53,
+          "text": "[Deuteronomy 28:53 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 54,
+          "text": "[Deuteronomy 28:54 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 55,
+          "text": "[Deuteronomy 28:55 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 56,
+          "text": "[Deuteronomy 28:56 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 57,
+          "text": "[Deuteronomy 28:57 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 58,
+          "text": "[Deuteronomy 28:58 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 59,
+          "text": "[Deuteronomy 28:59 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 60,
+          "text": "[Deuteronomy 28:60 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 61,
+          "text": "[Deuteronomy 28:61 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 62,
+          "text": "[Deuteronomy 28:62 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 63,
+          "text": "[Deuteronomy 28:63 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 64,
+          "text": "[Deuteronomy 28:64 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 65,
+          "text": "[Deuteronomy 28:65 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 66,
+          "text": "[Deuteronomy 28:66 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 67,
+          "text": "[Deuteronomy 28:67 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 68,
+          "text": "[Deuteronomy 28:68 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 29,
+      "title": "Renewal of the Covenant in Moab",
+      "verse_count": 29,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 29:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 29:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 29:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 29:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 29:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 29:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 29:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 29:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 29:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 29:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 29:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 29:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 29:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 29:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 29:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 29:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 29:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 29:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 29:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 29:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 29:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 29:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Deuteronomy 29:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Deuteronomy 29:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Deuteronomy 29:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Deuteronomy 29:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Deuteronomy 29:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Deuteronomy 29:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Deuteronomy 29:29 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 30,
+      "title": "Restoration After Exile and the Choice of Life or Death",
+      "verse_count": 20,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 30:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 30:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 30:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 30:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 30:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 30:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 30:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 30:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 30:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 30:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 30:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 30:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 30:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 30:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 30:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 30:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 30:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 30:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 30:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 30:20 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 31,
+      "title": "Joshua Commissioned and the Law Placed Beside the Ark",
+      "verse_count": 30,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 31:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 31:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 31:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 31:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 31:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 31:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 31:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 31:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 31:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 31:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 31:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 31:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 31:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 31:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 31:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 31:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 31:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 31:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 31:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 31:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 31:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 31:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Deuteronomy 31:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Deuteronomy 31:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Deuteronomy 31:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Deuteronomy 31:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Deuteronomy 31:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Deuteronomy 31:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Deuteronomy 31:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Deuteronomy 31:30 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 32,
+      "title": "The Song of Moses and Command to Ascend Mount Nebo",
+      "verse_count": 52,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 32:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 32:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 32:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 32:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 32:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 32:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 32:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 32:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 32:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 32:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 32:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 32:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 32:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 32:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 32:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 32:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 32:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 32:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 32:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 32:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 32:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 32:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Deuteronomy 32:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Deuteronomy 32:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Deuteronomy 32:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Deuteronomy 32:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Deuteronomy 32:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Deuteronomy 32:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Deuteronomy 32:29 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 30,
+          "text": "[Deuteronomy 32:30 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 31,
+          "text": "[Deuteronomy 32:31 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 32,
+          "text": "[Deuteronomy 32:32 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 33,
+          "text": "[Deuteronomy 32:33 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 34,
+          "text": "[Deuteronomy 32:34 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 35,
+          "text": "[Deuteronomy 32:35 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 36,
+          "text": "[Deuteronomy 32:36 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 37,
+          "text": "[Deuteronomy 32:37 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 38,
+          "text": "[Deuteronomy 32:38 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 39,
+          "text": "[Deuteronomy 32:39 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 40,
+          "text": "[Deuteronomy 32:40 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 41,
+          "text": "[Deuteronomy 32:41 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 42,
+          "text": "[Deuteronomy 32:42 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 43,
+          "text": "[Deuteronomy 32:43 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 44,
+          "text": "[Deuteronomy 32:44 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 45,
+          "text": "[Deuteronomy 32:45 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 46,
+          "text": "[Deuteronomy 32:46 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 47,
+          "text": "[Deuteronomy 32:47 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 48,
+          "text": "[Deuteronomy 32:48 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 49,
+          "text": "[Deuteronomy 32:49 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 50,
+          "text": "[Deuteronomy 32:50 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 51,
+          "text": "[Deuteronomy 32:51 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 52,
+          "text": "[Deuteronomy 32:52 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 33,
+      "title": "Moses's Blessing on the Tribes of Israel",
+      "verse_count": 29,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 33:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 33:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 33:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 33:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 33:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 33:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 33:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 33:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 33:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 33:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 33:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 33:12 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 13,
+          "text": "[Deuteronomy 33:13 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 14,
+          "text": "[Deuteronomy 33:14 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 15,
+          "text": "[Deuteronomy 33:15 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 16,
+          "text": "[Deuteronomy 33:16 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 17,
+          "text": "[Deuteronomy 33:17 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 18,
+          "text": "[Deuteronomy 33:18 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 19,
+          "text": "[Deuteronomy 33:19 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 20,
+          "text": "[Deuteronomy 33:20 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 21,
+          "text": "[Deuteronomy 33:21 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 22,
+          "text": "[Deuteronomy 33:22 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 23,
+          "text": "[Deuteronomy 33:23 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 24,
+          "text": "[Deuteronomy 33:24 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 25,
+          "text": "[Deuteronomy 33:25 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 26,
+          "text": "[Deuteronomy 33:26 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 27,
+          "text": "[Deuteronomy 33:27 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 28,
+          "text": "[Deuteronomy 33:28 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 29,
+          "text": "[Deuteronomy 33:29 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    },
+    {
+      "chapter": 34,
+      "title": "The Death of Moses",
+      "verse_count": 12,
+      "verses": [
+        {
+          "verse": 1,
+          "text": "[Deuteronomy 34:1 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 2,
+          "text": "[Deuteronomy 34:2 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 3,
+          "text": "[Deuteronomy 34:3 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 4,
+          "text": "[Deuteronomy 34:4 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 5,
+          "text": "[Deuteronomy 34:5 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 6,
+          "text": "[Deuteronomy 34:6 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 7,
+          "text": "[Deuteronomy 34:7 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 8,
+          "text": "[Deuteronomy 34:8 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 9,
+          "text": "[Deuteronomy 34:9 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 10,
+          "text": "[Deuteronomy 34:10 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 11,
+          "text": "[Deuteronomy 34:11 - Alfred Brima Version (ABV)]"
+        },
+        {
+          "verse": 12,
+          "text": "[Deuteronomy 34:12 - Alfred Brima Version (ABV)]"
+        }
+      ]
+    }
+  ]
+}
