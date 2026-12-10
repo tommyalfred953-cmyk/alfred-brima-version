@@ -358,8 +358,10 @@
         const NOTE_PREFIX = "abv_personal_note_v1_";
         const VOICE_PREF_KEY = "abv_voice_prefs_v1";
         const CHAPTER_DIRS = ["./chapters", "."];
+        const BOOK_FILE_PATHS = ["./genesis.json"];
 
         const chapterCache = new Map();
+        const bookDataCache = new Map();
 
         // Voice Reader State
         let availableVoices = [];
@@ -663,6 +665,53 @@
             return null;
         }
 
+        async function fetchBookJson(bookId) {
+            const key = bookId.toLowerCase();
+            if (bookDataCache.has(key)) {
+                return bookDataCache.get(key);
+            }
+
+            const candidates = [...new Set([`./${key}.json`, ...BOOK_FILE_PATHS])];
+
+            for (const filePath of candidates) {
+                try {
+                    const res = await fetch(filePath, { cache: "no-store" });
+                    if (res.ok) {
+                        const data = await res.json();
+                        if (!data) continue;
+
+                        if (Array.isArray(data.chapters)) {
+                            const matchId = String(data.id || data.book || data.name || "").toLowerCase().trim();
+                            if (!matchId || matchId === key) {
+                                bookDataCache.set(key, data);
+                                return data;
+                            }
+                        } else if (data.chapters && typeof data.chapters === "object") {
+                            const matchId = String(data.id || data.book || data.name || "").toLowerCase().trim();
+                            if (!matchId || matchId === key) {
+                                bookDataCache.set(key, data);
+                                return data;
+                            }
+                        }
+                    }
+                } catch (_) {}
+            }
+
+            bookDataCache.set(key, null);
+            return null;
+        }
+
+        function findChapterInBookData(bookData, chapterNum) {
+            if (!bookData || !bookData.chapters) return null;
+            if (Array.isArray(bookData.chapters)) {
+                return bookData.chapters.find((c) => String(c.chapter) === String(chapterNum)) || null;
+            }
+            if (typeof bookData.chapters === "object") {
+                return bookData.chapters[String(chapterNum)] || null;
+            }
+            return null;
+        }
+
         function initSelectors() {
             const bookSelect = document.getElementById("bookSelect");
             bookSelect.innerHTML = BIBLE_BOOKS.map((b) => {
@@ -795,6 +844,18 @@
                     chapter,
                     formatVersesArray(perChapterJson.verses),
                     perChapterJson.summary || ""
+                );
+                return;
+            }
+
+            const bookJson = await fetchBookJson(bookId);
+            const bookChapter = findChapterInBookData(bookJson, chapter);
+            if (bookChapter && bookChapter.verses && Object.keys(bookChapter.verses).length > 0) {
+                renderVersesList(
+                    bookObj,
+                    chapter,
+                    formatVersesArray(bookChapter.verses),
+                    bookChapter.summary || ""
                 );
                 return;
             }
