@@ -4,12 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0f766e">
-    <title>Alfred Brima Version — All 66 Books (Genesis to Revelation)</title>
+    <title>Alfred Brima Version (ABV) — All 66 Books (Genesis to Revelation)</title>
     <link rel="manifest" href="manifest.json">
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         * {
             font-weight: 700 !important;
+        }
+        .active-verse {
+            background-color: #f0fdfa;
+            border-left: 4px solid #0f766e;
+            padding-left: 0.75rem;
+            border-radius: 0.5rem;
         }
     </style>
 </head>
@@ -18,7 +24,7 @@
         <header class="bg-white border border-stone-200 rounded-2xl p-7 space-y-6 shadow-sm">
             <div class="flex flex-wrap items-center justify-between gap-4 pb-2 border-b border-stone-100">
                 <span class="text-sm font-bold uppercase tracking-wider text-teal-700">
-                    Alfred Brima Version • Genesis to Revelation (66 Books)
+                    Alfred Brima Version (ABV) • Genesis to Revelation (66 Books)
                 </span>
                 <span id="testamentBadge" class="text-sm font-bold px-3.5 py-1.5 rounded-full bg-teal-50 text-teal-800">
                     Old Testament
@@ -27,7 +33,7 @@
 
             <div class="space-y-3">
                 <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-stone-900 leading-snug">
-                    Alfred Brima Version — Holy Bible
+                    Alfred Brima Version (ABV) — Holy Bible
                 </h1>
                 <p class="text-base sm:text-lg font-bold text-stone-600 leading-relaxed">
                     Very simple, everyday English edition written in fresh, clear words across all 66 books.
@@ -52,7 +58,7 @@
                     </label>
                     <select
                         id="chapterSelect"
-                        onchange="loadChapter()"
+                        onchange="onChapterSelectChange()"
                         class="w-full bg-stone-50 border border-stone-300 rounded-xl px-4 py-3 text-base font-bold text-stone-900"
                     ></select>
                 </div>
@@ -70,6 +76,99 @@
                         <option value="text-2xl leading-loose" selected>Extra Large</option>
                         <option value="text-3xl leading-relaxed">Huge</option>
                     </select>
+                </div>
+            </div>
+
+            <!-- Voice Reader Controls (Men & Women Voices) -->
+            <div class="bg-teal-50/80 border border-teal-200 rounded-2xl p-5 space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="text-sm font-bold uppercase tracking-wider text-teal-900">
+                        ABV Voice Reader (Men &amp; Women Voices)
+                    </span>
+                    <span id="voiceStatus" class="text-xs font-bold px-3 py-1 rounded-full bg-white text-teal-800 border border-teal-200">
+                        Ready
+                    </span>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-3">
+                    <button
+                        id="playChapterBtn"
+                        type="button"
+                        onclick="startReadingChapter()"
+                        class="text-base font-bold px-5 py-2.5 rounded-xl bg-teal-700 text-white hover:bg-teal-800 transition"
+                    >
+                        ▶ Read Chapter
+                    </button>
+                    <button
+                        id="pauseResumeBtn"
+                        type="button"
+                        onclick="togglePauseResume()"
+                        class="text-base font-bold px-4 py-2.5 rounded-xl bg-white text-stone-900 border border-stone-300 hover:bg-stone-100 transition"
+                    >
+                        ⏸ Pause
+                    </button>
+                    <button
+                        type="button"
+                        onclick="stopReading()"
+                        class="text-base font-bold px-4 py-2.5 rounded-xl bg-stone-200 text-stone-900 hover:bg-stone-300 transition"
+                    >
+                        ⏹ Stop
+                    </button>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-1">
+                    <div class="space-y-1.5">
+                        <label for="voiceModeSelect" class="block text-xs font-bold uppercase text-stone-700">
+                            Voice Mode
+                        </label>
+                        <select
+                            id="voiceModeSelect"
+                            onchange="saveVoiceSettings()"
+                            class="w-full bg-white border border-stone-300 rounded-xl px-3 py-2.5 text-sm font-bold text-stone-900"
+                        >
+                            <option value="alternate">Alternate Men &amp; Women</option>
+                            <option value="female">Woman Voice Only</option>
+                            <option value="male">Man Voice Only</option>
+                            <option value="dialogue">Narrator + Spoken Mix</option>
+                        </select>
+                    </div>
+
+                    <div class="space-y-1.5">
+                        <label for="femaleVoiceSelect" class="block text-xs font-bold uppercase text-stone-700">
+                            Woman Voice
+                        </label>
+                        <select
+                            id="femaleVoiceSelect"
+                            onchange="saveVoiceSettings()"
+                            class="w-full bg-white border border-stone-300 rounded-xl px-3 py-2.5 text-sm font-bold text-stone-900"
+                        ></select>
+                    </div>
+
+                    <div class="space-y-1.5">
+                        <label for="maleVoiceSelect" class="block text-xs font-bold uppercase text-stone-700">
+                            Man Voice
+                        </label>
+                        <select
+                            id="maleVoiceSelect"
+                            onchange="saveVoiceSettings()"
+                            class="w-full bg-white border border-stone-300 rounded-xl px-3 py-2.5 text-sm font-bold text-stone-900"
+                        ></select>
+                    </div>
+
+                    <div class="space-y-1.5">
+                        <label for="speechRateSelect" class="block text-xs font-bold uppercase text-stone-700">
+                            Speed
+                        </label>
+                        <select
+                            id="speechRateSelect"
+                            onchange="saveVoiceSettings()"
+                            class="w-full bg-white border border-stone-300 rounded-xl px-3 py-2.5 text-sm font-bold text-stone-900"
+                        >
+                            <option value="0.85">Slow (0.85x)</option>
+                            <option value="1" selected>Normal (1.0x)</option>
+                            <option value="1.15">Brisk (1.15x)</option>
+                        </select>
+                    </div>
                 </div>
             </div>
 
@@ -91,14 +190,14 @@
             </div>
         </header>
 
-        <!-- Alfred Brima Version Chapter Reading -->
+        <!-- Alfred Brima Version (ABV) Chapter Reading -->
         <main id="chapterContainer" class="bg-white border border-stone-200 rounded-2xl p-7 space-y-6 shadow-sm"></main>
 
-        <!-- Alfred Brima Version Personal Study Notes -->
+        <!-- Alfred Brima Version (ABV) Personal Study Notes -->
         <section class="bg-teal-50/70 border border-teal-200 rounded-2xl p-7 space-y-5 shadow-sm">
             <div class="flex flex-wrap items-center justify-between gap-3">
                 <h2 class="text-xl sm:text-2xl font-bold text-teal-950 leading-snug">
-                    Alfred Brima Version — Personal Study Notes
+                    Alfred Brima Version (ABV) — Personal Study Notes
                 </h2>
                 <span class="text-sm font-bold text-teal-800">Saved Automatically</span>
             </div>
@@ -115,7 +214,7 @@
         </section>
 
         <footer class="text-center text-sm font-bold text-stone-500 pt-4 pb-2">
-            Alfred Brima Version • Complete 66-Book Bible (Genesis to Revelation)
+            Alfred Brima Version (ABV) • Complete 66-Book Bible (Genesis to Revelation)
         </footer>
     </div>
 
@@ -243,7 +342,7 @@
                     "18": "Noah's sons who came out of the big boat were Shem, Ham, and Japheth—and Ham was the father of Canaan.",
                     "19": "Those three were Noah's sons, and from them people spread out across the whole earth.",
                     "20": "Noah began to farm the soil and planted a vineyard.",
-                    "21": "He drank some of the wine, became drunk, and lay uncovered inside his tent.",
+                    "21": "He drank some of the wine, became drunk and lay uncovered inside his tent.",
                     "22": "Ham, the father of Canaan, saw his father uncovered and went outside to tell his two brothers.",
                     "23": "Then Shem and Japheth took a cloak, laid it across both of their shoulders, walked backward, and covered their father while looking away so they would not see him uncovered.",
                     "24": "When Noah woke up from his wine and learned what his youngest son had done to him,",
@@ -257,28 +356,334 @@
         };
 
         const NOTE_PREFIX = "abv_personal_note_v1_";
-        const BIBLE_JSON_PATHS = ["./simple-bible.json", "./genesis.json"];
-        let localBibleData = null;
-        let hasAttemptedBibleFetch = false;
+        const VOICE_PREF_KEY = "abv_voice_prefs_v1";
+        const CHAPTER_DIRS = ["./chapters", "."];
+        const LEGACY_BIBLE_PATHS = ["./simple-bible.json", "./genesis.json"];
 
-        async function getLocalBibleData() {
-            if (localBibleData) return localBibleData;
-            if (hasAttemptedBibleFetch) return null;
-            hasAttemptedBibleFetch = true;
+        const chapterCache = new Map();
+        let legacyBibleData = null;
+        let hasAttemptedLegacyFetch = false;
 
-            for (const path of BIBLE_JSON_PATHS) {
+        // Voice Reader State
+        let availableVoices = [];
+        let currentReadingQueue = [];
+        let currentReadingIndex = 0;
+        let isReadingActive = false;
+        let isReadingPaused = false;
+        let readingSessionId = 0;
+
+        const FEMALE_NAME_HINTS = [
+            "female", "woman", "girl", "samantha", "victoria", "karen", "moira",
+            "tessa", "fiona", "veena", "allison", "ava", "susan", "zoe", "aria",
+            "jenny", "hazel", "libby", "sonia", "natasha", "clara", "emma", "olivia",
+            "google uk english female", "google us english"
+        ];
+
+        const MALE_NAME_HINTS = [
+            "male", "man", "boy", "daniel", "alex", "fred", "jorge", "diego",
+            "arthur", "oliver", "ryan", "guy", "george", "thomas", "liam", "noah",
+            "google uk english male"
+        ];
+
+        function scoreFemaleVoice(voice) {
+            const label = `${voice.name} ${voice.lang}`.toLowerCase();
+            let score = 0;
+            if (FEMALE_NAME_HINTS.some((h) => label.includes(h))) score += 10;
+            if (MALE_NAME_HINTS.some((h) => label.includes(h))) score -= 10;
+            if (label.startsWith("en")) score += 2;
+            return score;
+        }
+
+        function scoreMaleVoice(voice) {
+            const label = `${voice.name} ${voice.lang}`.toLowerCase();
+            let score = 0;
+            if (MALE_NAME_HINTS.some((h) => label.includes(h))) score += 10;
+            if (FEMALE_NAME_HINTS.some((h) => label.includes(h))) score -= 10;
+            if (label.startsWith("en")) score += 2;
+            return score;
+        }
+
+        function populateVoiceSelectors() {
+            if (!("speechSynthesis" in window)) return;
+            availableVoices = window.speechSynthesis.getVoices() || [];
+            if (!availableVoices.length) return;
+
+            const femaleSelect = document.getElementById("femaleVoiceSelect");
+            const maleSelect = document.getElementById("maleVoiceSelect");
+            if (!femaleSelect || !maleSelect) return;
+
+            const saved = loadVoiceSettings();
+
+            const femaleSorted = [...availableVoices].sort((a, b) => scoreFemaleVoice(b) - scoreFemaleVoice(a));
+            const maleSorted = [...availableVoices].sort((a, b) => scoreMaleVoice(b) - scoreMaleVoice(a));
+
+            const defaultFemale = saved.femaleVoice || (femaleSorted[0] && femaleSorted[0].name) || "";
+            let defaultMale = saved.maleVoice || (maleSorted[0] && maleSorted[0].name) || "";
+            if (!saved.maleVoice && defaultMale === defaultFemale && availableVoices.length > 1) {
+                const alt = maleSorted.find((v) => v.name !== defaultFemale);
+                if (alt) defaultMale = alt.name;
+            }
+
+            femaleSelect.innerHTML = femaleSorted.map((v) =>
+                `<option value="${escapeHtml(v.name)}" ${v.name === defaultFemale ? "selected" : ""}>${escapeHtml(v.name)} (${escapeHtml(v.lang)})</option>`
+            ).join("");
+
+            maleSelect.innerHTML = maleSorted.map((v) =>
+                `<option value="${escapeHtml(v.name)}" ${v.name === defaultMale ? "selected" : ""}>${escapeHtml(v.name)} (${escapeHtml(v.lang)})</option>`
+            ).join("");
+        }
+
+        function loadVoiceSettings() {
+            try {
+                return JSON.parse(localStorage.getItem(VOICE_PREF_KEY) || "{}");
+            } catch (_) {
+                return {};
+            }
+        }
+
+        function applySavedVoiceSettings() {
+            const saved = loadVoiceSettings();
+            if (saved.mode && document.getElementById("voiceModeSelect")) {
+                document.getElementById("voiceModeSelect").value = saved.mode;
+            }
+            if (saved.rate && document.getElementById("speechRateSelect")) {
+                document.getElementById("speechRateSelect").value = saved.rate;
+            }
+        }
+
+        function saveVoiceSettings() {
+            const prefs = {
+                mode: document.getElementById("voiceModeSelect")?.value || "alternate",
+                femaleVoice: document.getElementById("femaleVoiceSelect")?.value || "",
+                maleVoice: document.getElementById("maleVoiceSelect")?.value || "",
+                rate: document.getElementById("speechRateSelect")?.value || "1"
+            };
+            localStorage.setItem(VOICE_PREF_KEY, JSON.stringify(prefs));
+        }
+
+        function setVoiceStatus(text) {
+            const el = document.getElementById("voiceStatus");
+            if (el) el.textContent = text;
+        }
+
+        function highlightVerseElement(elementId) {
+            document.querySelectorAll("[data-verse-row]").forEach((row) => {
+                row.classList.remove("active-verse");
+            });
+            if (!elementId) return;
+            const target = document.getElementById(elementId);
+            if (target) {
+                target.classList.add("active-verse");
+                target.scrollIntoView({ behavior: "smooth", block: "center" });
+            }
+        }
+
+        function stopReading() {
+            readingSessionId += 1;
+            isReadingActive = false;
+            isReadingPaused = false;
+            currentReadingQueue = [];
+            currentReadingIndex = 0;
+            highlightVerseElement(null);
+            if ("speechSynthesis" in window) {
+                window.speechSynthesis.cancel();
+            }
+            const pauseBtn = document.getElementById("pauseResumeBtn");
+            if (pauseBtn) pauseBtn.textContent = "⏸ Pause";
+            setVoiceStatus("Stopped");
+        }
+
+        function togglePauseResume() {
+            if (!("speechSynthesis" in window) || !isReadingActive) return;
+            const pauseBtn = document.getElementById("pauseResumeBtn");
+
+            if (!isReadingPaused) {
+                window.speechSynthesis.pause();
+                isReadingPaused = true;
+                if (pauseBtn) pauseBtn.textContent = "▶ Resume";
+                setVoiceStatus("Paused");
+            } else {
+                window.speechSynthesis.resume();
+                isReadingPaused = false;
+                if (pauseBtn) pauseBtn.textContent = "⏸ Pause";
+                setVoiceStatus("Reading...");
+            }
+        }
+
+        function pickVoiceForSegment(segmentIndex, text) {
+            if (!availableVoices.length) {
+                availableVoices = window.speechSynthesis.getVoices() || [];
+            }
+
+            const mode = document.getElementById("voiceModeSelect")?.value || "alternate";
+            const femaleName = document.getElementById("femaleVoiceSelect")?.value || "";
+            const maleName = document.getElementById("maleVoiceSelect")?.value || "";
+
+            const femaleVoice = availableVoices.find((v) => v.name === femaleName) || availableVoices[0] || null;
+            const maleVoice = availableVoices.find((v) => v.name === maleName) || availableVoices[1] || femaleVoice;
+
+            if (mode === "female") {
+                return { voice: femaleVoice, genderLabel: "Woman", pitch: 1.05 };
+            }
+            if (mode === "male") {
+                return { voice: maleVoice, genderLabel: "Man", pitch: 0.92 };
+            }
+            if (mode === "dialogue") {
+                const hasQuote = /['"“”]/.test(text);
+                if (hasQuote) {
+                    return { voice: maleVoice, genderLabel: "Man", pitch: 0.95 };
+                }
+                return { voice: femaleVoice, genderLabel: "Woman", pitch: 1.05 };
+            }
+
+            // Default: alternate between Woman and Man voices
+            if (segmentIndex % 2 === 0) {
+                return { voice: femaleVoice, genderLabel: "Woman", pitch: 1.05 };
+            }
+            return { voice: maleVoice, genderLabel: "Man", pitch: 0.92 };
+        }
+
+        function buildChapterReadingQueue() {
+            const bookName = BIBLE_BOOKS.find((b) => b.id === document.getElementById("bookSelect").value)?.name || "Chapter";
+            const chNum = document.getElementById("chapterSelect").value;
+            const queue = [];
+
+            const summaryEl = document.getElementById("chapterSummaryText");
+            if (summaryEl && summaryEl.textContent.trim()) {
+                queue.push({
+                    elementId: "chapterSummaryBox",
+                    label: `${bookName} ${chNum} Summary`,
+                    text: `${bookName} chapter ${chNum}. Summary: ${summaryEl.textContent.trim()}`
+                });
+            }
+
+            document.querySelectorAll("[data-verse-row]").forEach((row) => {
+                const vNum = row.getAttribute("data-verse-num") || "";
+                const vText = row.getAttribute("data-verse-text") || "";
+                if (vText.trim()) {
+                    queue.push({
+                        elementId: row.id,
+                        label: `Verse ${vNum}`,
+                        text: `Verse ${vNum}. ${vText.trim()}`
+                    });
+                }
+            });
+
+            return queue;
+        }
+
+        function speakNextItem(sessionId) {
+            if (sessionId !== readingSessionId || !isReadingActive) return;
+
+            if (currentReadingIndex >= currentReadingQueue.length) {
+                stopReading();
+                setVoiceStatus("Finished Chapter");
+                return;
+            }
+
+            const item = currentReadingQueue[currentReadingIndex];
+            const rate = parseFloat(document.getElementById("speechRateSelect")?.value || "1") || 1;
+            const { voice, genderLabel, pitch } = pickVoiceForSegment(currentReadingIndex, item.text);
+
+            highlightVerseElement(item.elementId);
+            setVoiceStatus(`${genderLabel} Voice • ${item.label}`);
+
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            if (voice) utterance.voice = voice;
+            utterance.rate = rate;
+            utterance.pitch = pitch;
+
+            utterance.onend = () => {
+                if (sessionId !== readingSessionId || !isReadingActive) return;
+                currentReadingIndex += 1;
+                speakNextItem(sessionId);
+            };
+
+            utterance.onerror = () => {
+                if (sessionId !== readingSessionId || !isReadingActive) return;
+                currentReadingIndex += 1;
+                speakNextItem(sessionId);
+            };
+
+            window.speechSynthesis.speak(utterance);
+        }
+
+        function startReadingChapter() {
+            if (!("speechSynthesis" in window)) {
+                setVoiceStatus("Voice Reader not supported on this browser");
+                return;
+            }
+
+            const queue = buildChapterReadingQueue();
+            if (!queue.length) {
+                setVoiceStatus("No text to read in this chapter");
+                return;
+            }
+
+            stopReading();
+            readingSessionId += 1;
+            const activeSession = readingSessionId;
+            currentReadingQueue = queue;
+            currentReadingIndex = 0;
+            isReadingActive = true;
+            isReadingPaused = false;
+
+            const pauseBtn = document.getElementById("pauseResumeBtn");
+            if (pauseBtn) pauseBtn.textContent = "⏸ Pause";
+
+            speakNextItem(activeSession);
+        }
+
+        function escapeHtml(str) {
+            return String(str ?? "")
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;");
+        }
+
+        async function fetchChapterJson(bookId, chapterNum) {
+            const cacheKey = `${bookId.toLowerCase()}-${chapterNum}`;
+            if (chapterCache.has(cacheKey)) {
+                return chapterCache.get(cacheKey);
+            }
+
+            for (const dir of CHAPTER_DIRS) {
+                const filePath = `${dir}/${bookId.toLowerCase()}-${chapterNum}.json`;
+                try {
+                    const res = await fetch(filePath, { cache: "no-store" });
+                    if (res.ok) {
+                        const data = await res.json();
+                        if (data && data.verses) {
+                            chapterCache.set(cacheKey, data);
+                            return data;
+                        }
+                    }
+                } catch (_) {}
+            }
+
+            chapterCache.set(cacheKey, null);
+            return null;
+        }
+
+        async function getLegacyBibleData() {
+            if (legacyBibleData) return legacyBibleData;
+            if (hasAttemptedLegacyFetch) return null;
+            hasAttemptedLegacyFetch = true;
+
+            for (const path of LEGACY_BIBLE_PATHS) {
                 try {
                     const res = await fetch(path, { cache: "no-store" });
                     if (res.ok) {
-                        localBibleData = await res.json();
-                        return localBibleData;
+                        legacyBibleData = await res.json();
+                        return legacyBibleData;
                     }
                 } catch (_) {}
             }
             return null;
         }
 
-        function findLocalChapter(data, bookId, bookName, chapterNum) {
+        function findLegacyChapter(data, bookId, bookName, chapterNum) {
             if (!data) return null;
             const books = Array.isArray(data.books) ? data.books : (data.chapters ? [data] : []);
             const bookObj = books.find((b) => {
@@ -314,7 +719,13 @@
         }
 
         function onBookChange() {
+            stopReading();
             populateChapters(1);
+            loadChapter();
+        }
+
+        function onChapterSelectChange() {
+            stopReading();
             loadChapter();
         }
 
@@ -345,47 +756,59 @@
             versesList.className = `space-y-6 font-bold text-stone-900 pt-2 ${sizeSelect.value}`;
         }
 
+        function formatVersesArray(verses) {
+            if (Array.isArray(verses)) {
+                return verses.map((text, idx) => ({
+                    num: idx + 1,
+                    text: String(text ?? "").trim()
+                }));
+            }
+            return Object.entries(verses).map(([num, text]) => ({
+                num,
+                text: String(text ?? "").trim()
+            }));
+        }
+
         function renderVersesList(bookObj, chapterNum, versesArray, summaryText = "") {
             const container = document.getElementById("chapterContainer");
             const sizeClass = document.getElementById("textSizeSelect")?.value || "text-2xl leading-loose";
             const summaryHtml = summaryText
-                ? `<div class="bg-teal-50 border-l-4 border-teal-700 rounded-xl p-5 text-lg sm:text-xl font-bold text-stone-900 leading-relaxed">${summaryText}</div>`
+                ? `<div id="chapterSummaryBox" class="bg-teal-50 border-l-4 border-teal-700 rounded-xl p-5 text-lg sm:text-xl font-bold text-stone-900 leading-relaxed"><span id="chapterSummaryText">${escapeHtml(summaryText)}</span></div>`
                 : "";
 
             container.innerHTML = `
                 <div class="border-b border-stone-100 pb-4 space-y-2">
                     <p class="text-sm font-bold uppercase tracking-wider text-teal-700">
-                        ${bookObj.testament} • Alfred Brima Version
+                        ${escapeHtml(bookObj.testament)} • Alfred Brima Version (ABV)
                     </p>
                     <h2 class="text-2xl sm:text-3xl font-bold text-stone-900 leading-snug">
-                        ${bookObj.name} ${chapterNum}
+                        ${escapeHtml(bookObj.name)} ${escapeHtml(chapterNum)} (ABV)
                     </h2>
                 </div>
                 ${summaryHtml}
                 <div id="versesList" class="space-y-6 font-bold text-stone-900 pt-2 ${sizeClass}">
-                    ${versesArray.map((v) =>
-                        `<p class="pb-4 border-b border-stone-100 last:border-b-0"><span class="text-teal-700 mr-3">${v.num}</span>${v.text}</p>`
+                    ${versesArray.map((v, index) =>
+                        `<p id="verse-row-${index}" data-verse-row="true" data-verse-num="${escapeHtml(v.num)}" data-verse-text="${escapeHtml(v.text)}" class="pb-4 border-b border-stone-100 last:border-b-0"><span class="text-teal-700 mr-3">${escapeHtml(v.num)}</span>${escapeHtml(v.text)}</p>`
                     ).join("")}
                 </div>
             `;
         }
 
-        function renderEmptyChapter(bookObj, chapterNum, loadedData) {
+        function renderEmptyChapter(bookObj, chapterNum) {
             const container = document.getElementById("chapterContainer");
-            const statusMessage = loadedData
-                ? `${bookObj.name} Chapter ${chapterNum} is not in simple-bible.json yet.`
-                : `Could not load simple-bible.json from the site folder. Check that simple-bible.json is next to index.html and contains valid JSON.`;
+            const expectedPath = `chapters/${bookObj.id}-${chapterNum}.json`;
+            const statusMessage = `${bookObj.name} Chapter ${chapterNum} (ABV) is not available yet (expected ${expectedPath}).`;
 
             container.innerHTML = `
                 <div class="border-b border-stone-100 pb-4 space-y-2">
                     <p class="text-sm font-bold uppercase tracking-wider text-teal-700">
-                        ${bookObj.testament} • Alfred Brima Version
+                        ${escapeHtml(bookObj.testament)} • Alfred Brima Version (ABV)
                     </p>
                     <h2 class="text-2xl sm:text-3xl font-bold text-stone-900 leading-snug">
-                        ${bookObj.name} ${chapterNum}
+                        ${escapeHtml(bookObj.name)} ${escapeHtml(chapterNum)} (ABV)
                     </h2>
                 </div>
-                <p class="text-lg font-bold text-stone-600 leading-relaxed">${statusMessage}</p>
+                <p class="text-lg font-bold text-stone-600 leading-relaxed">${escapeHtml(statusMessage)}</p>
             `;
         }
 
@@ -396,45 +819,48 @@
 
             loadPersonalNote();
 
-            const localData = await getLocalBibleData();
-            const localChapter = findLocalChapter(localData, bookId, bookObj.name, chapter);
-
-            if (localChapter && localChapter.verses && Object.keys(localChapter.verses).length > 0) {
-                const verseEntries = Array.isArray(localChapter.verses)
-                    ? localChapter.verses.map((text, idx) => ({ num: idx + 1, text: String(text ?? "").trim() }))
-                    : Object.entries(localChapter.verses).map(([num, text]) => ({ num, text: String(text ?? "").trim() }));
-
+            const perChapterJson = await fetchChapterJson(bookId, chapter);
+            if (perChapterJson && perChapterJson.verses && Object.keys(perChapterJson.verses).length > 0) {
                 renderVersesList(
                     bookObj,
                     chapter,
-                    verseEntries,
-                    localChapter.summary || ""
+                    formatVersesArray(perChapterJson.verses),
+                    perChapterJson.summary || ""
+                );
+                return;
+            }
+
+            const legacyData = await getLegacyBibleData();
+            const legacyChapter = findLegacyChapter(legacyData, bookId, bookObj.name, chapter);
+            if (legacyChapter && legacyChapter.verses && Object.keys(legacyChapter.verses).length > 0) {
+                renderVersesList(
+                    bookObj,
+                    chapter,
+                    formatVersesArray(legacyChapter.verses),
+                    legacyChapter.summary || ""
                 );
                 return;
             }
 
             if (bookId === "genesis" && BUILTIN_ABV_GENESIS[String(chapter)]) {
                 const builtin = BUILTIN_ABV_GENESIS[String(chapter)];
-                const verseEntries = Object.entries(builtin.verses).map(([num, text]) => ({
-                    num,
-                    text: String(text ?? "").trim()
-                }));
                 renderVersesList(
                     bookObj,
                     chapter,
-                    verseEntries,
+                    formatVersesArray(builtin.verses),
                     builtin.summary || ""
                 );
                 return;
             }
 
-            renderEmptyChapter(bookObj, chapter, localData);
+            renderEmptyChapter(bookObj, chapter);
         }
 
         function prevChapter() {
             const chSelect = document.getElementById("chapterSelect");
             const current = parseInt(chSelect.value, 10);
             if (current > 1) {
+                stopReading();
                 chSelect.value = String(current - 1);
                 loadChapter();
             }
@@ -444,9 +870,16 @@
             const chSelect = document.getElementById("chapterSelect");
             const current = parseInt(chSelect.value, 10);
             if (current < chSelect.options.length) {
+                stopReading();
                 chSelect.value = String(current + 1);
                 loadChapter();
             }
+        }
+
+        if ("speechSynthesis" in window) {
+            window.speechSynthesis.onvoiceschanged = () => {
+                populateVoiceSelectors();
+            };
         }
 
         if ("serviceWorker" in navigator) {
@@ -455,6 +888,8 @@
             });
         }
 
+        applySavedVoiceSettings();
+        populateVoiceSelectors();
         initSelectors();
         loadChapter();
     </script>
