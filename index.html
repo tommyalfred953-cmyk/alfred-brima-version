@@ -358,11 +358,8 @@
         const NOTE_PREFIX = "abv_personal_note_v1_";
         const VOICE_PREF_KEY = "abv_voice_prefs_v1";
         const CHAPTER_DIRS = ["./chapters", "."];
-        const LEGACY_BIBLE_PATHS = ["./simple-bible.json", "./genesis.json"];
 
         const chapterCache = new Map();
-        let legacyBibleData = null;
-        let hasAttemptedLegacyFetch = false;
 
         // Voice Reader State
         let availableVoices = [];
@@ -666,34 +663,6 @@
             return null;
         }
 
-        async function getLegacyBibleData() {
-            if (legacyBibleData) return legacyBibleData;
-            if (hasAttemptedLegacyFetch) return null;
-            hasAttemptedLegacyFetch = true;
-
-            for (const path of LEGACY_BIBLE_PATHS) {
-                try {
-                    const res = await fetch(path, { cache: "no-store" });
-                    if (res.ok) {
-                        legacyBibleData = await res.json();
-                        return legacyBibleData;
-                    }
-                } catch (_) {}
-            }
-            return null;
-        }
-
-        function findLegacyChapter(data, bookId, bookName, chapterNum) {
-            if (!data) return null;
-            const books = Array.isArray(data.books) ? data.books : (data.chapters ? [data] : []);
-            const bookObj = books.find((b) => {
-                const bid = String(b.id || b.book || b.name || "").toLowerCase().trim();
-                return bid === bookId.toLowerCase() || bid === bookName.toLowerCase();
-            });
-            if (!bookObj || !Array.isArray(bookObj.chapters)) return null;
-            return bookObj.chapters.find((c) => String(c.chapter) === String(chapterNum)) || null;
-        }
-
         function initSelectors() {
             const bookSelect = document.getElementById("bookSelect");
             bookSelect.innerHTML = BIBLE_BOOKS.map((b) => {
@@ -826,18 +795,6 @@
                     chapter,
                     formatVersesArray(perChapterJson.verses),
                     perChapterJson.summary || ""
-                );
-                return;
-            }
-
-            const legacyData = await getLegacyBibleData();
-            const legacyChapter = findLegacyChapter(legacyData, bookId, bookObj.name, chapter);
-            if (legacyChapter && legacyChapter.verses && Object.keys(legacyChapter.verses).length > 0) {
-                renderVersesList(
-                    bookObj,
-                    chapter,
-                    formatVersesArray(legacyChapter.verses),
-                    legacyChapter.summary || ""
                 );
                 return;
             }
